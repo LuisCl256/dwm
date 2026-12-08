@@ -1,0 +1,19 @@
+{
+  "status": 200,
+  "trace": "9d8da07cebb9",
+  "body": {
+    "nombre": "Cliente Ficticio I4",
+    "items": [
+      {
+        "product_id": "ramo-aurora",
+        "nombre": "Ramo Aurora",
+        "quantity": 2,
+        "subtotal": 37980
+      }
+    ],
+    "numero_pedido": "FV-2026-EC5E61B6E010",
+    "estado": "cancelado",
+    "total": 37980
+  },
+  "hash_expuesto": false
+}

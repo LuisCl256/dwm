@@ -1,0 +1,28 @@
+{
+  "RUN": "RUN249",
+  "prueba": "P18",
+  "criterio": "CA13",
+  "version": "U3-RC2",
+  "revision_prueba": "1.0",
+  "fecha_hora": "2026-12-08T11:45:37.843094-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "emulacion": true,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "cliente ficticio",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "esperado": "JWT genuino expira; 401, sesión local eliminada, relogin exitoso, TTL restaurado",
+  "correlaciones": [
+    "1a8d14739aa1",
+    "e6ea41e7eae7",
+    "c9b181101766",
+    "8921adcd3991"
+  ],
+  "limitacion": "Entorno local y datos ficticios; revisión humana pendiente",
+  "restauracion": "TTL normal 1800 verificado mediante nuevo login",
+  "observado": "JWT genuino expira; 401, sesión local eliminada, relogin exitoso, TTL restaurado"
+}

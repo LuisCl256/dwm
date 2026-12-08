@@ -1,0 +1,23 @@
+clients-1             | INFO:     [VIDEO Backend Clients] trace=e3414c8eda80 token interno validado; SELECT flor_clients.clients para login
+clients-1             | INFO:     [VIDEO Persistencia] trace=e3414c8eda80 MongoDB find_one correcto; Argon2id verificado
+gateway-1             | INFO:     [VIDEO Gateway] trace=e3414c8eda80 enrutando POST /internal/login al backend Clients
+clients-1             | INFO:     [VIDEO Backend Clients] trace=417e601bff41 JWT RSA validado en backend; rol=admin
+clients-1             | INFO:     [VIDEO Persistencia] trace=417e601bff41 MongoDB find_one flor_clients.clients por usuario autenticado
+clients-1             | INFO:     [VIDEO Persistencia] trace=417e601bff41 MongoDB consulta de perfil correcta
+gateway-1             | INFO:     [VIDEO Gateway] trace=e3414c8eda80 respuesta backend Clients HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=e3414c8eda80 credenciales confirmadas por Clients; JWT emitido rol=admin
+gateway-1             | INFO:     [VIDEO Gateway] trace=417e601bff41 recibió GET /api/clients/clients/me
+gateway-1             | INFO:     [VIDEO Gateway] trace=417e601bff41 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=417e601bff41 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=417e601bff41 enrutando GET a backend=clients ruta=/clients/me
+gateway-1             | INFO:     [VIDEO Gateway] trace=417e601bff41 backend=clients respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=01fdc6b77f59 recibió GET /api/analytics/analytics/summary
+gateway-1             | INFO:     [VIDEO Gateway] trace=01fdc6b77f59 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=01fdc6b77f59 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=01fdc6b77f59 enrutando GET a backend=analytics ruta=/analytics/summary
+gateway-1             | WARNING:  trace=01fdc6b77f59 backend=analytics no disponible HTTP=502
+gateway-1             | INFO:     [VIDEO Gateway] trace=80658d0ff901 recibió GET /api/analytics/analytics/summary
+gateway-1             | INFO:     [VIDEO Gateway] trace=80658d0ff901 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=80658d0ff901 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=80658d0ff901 enrutando GET a backend=analytics ruta=/analytics/summary
+gateway-1             | INFO:     [VIDEO Gateway] trace=80658d0ff901 backend=analytics respondió HTTP=200

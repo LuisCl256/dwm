@@ -1,0 +1,9 @@
+{
+  "status": 200,
+  "trace": "5c54f0a34500",
+  "body": {
+    "id": "ramo-aurora",
+    "precio": 18990,
+    "stock": 20
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "method": "GET",
+  "url": "http://127.0.0.1:8000/api/inventory/products",
+  "status": 502,
+  "X-Request-ID": "e931d5d88ea7",
+  "body": {
+    "detail": "Servicio interno no disponible"
+  }
+}

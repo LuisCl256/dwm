@@ -1,0 +1,16 @@
+[
+  {
+    "event_id": "b7b2b77a-0f99-4a02-9df8-49fad07a3b3b",
+    "event_type": "order.created",
+    "numero_pedido": "FV-2026-FD77818A1A21",
+    "total": 37980,
+    "sent_at": "2026-12-08 13:48:49.665000"
+  },
+  {
+    "event_id": "153fd507-696b-43f0-b000-7b26a4eed1a4",
+    "event_type": "payment.approved",
+    "numero_pedido": "FV-2026-FD77818A1A21",
+    "total": 37980,
+    "sent_at": "2026-12-08 13:48:49.664000"
+  }
+]

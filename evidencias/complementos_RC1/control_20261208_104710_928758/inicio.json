@@ -1,0 +1,275 @@
+{
+  "control": {
+    "codigo_sha256": {
+      "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "backend/app/admin_cli.py": "8519afdf1c63167a88e7e779555be2be537a5a978a3cbba44988d5a32b96b1cc",
+      "backend/app/analytics.py": "a5b5f213bce3d2099300b33f1651283a017de04075c96610d38279a81179909c",
+      "backend/app/auth_service.py": "ab4a7efca53e7164841d2eec05028ed73a825a30ca700e3837282003191b6b0e",
+      "backend/app/catalog.py": "c6c76589937c1c333bdc220de41150bdd32efff848d000cd0d016e2f185624c1",
+      "backend/app/clients.py": "e873bc982d12eb4ac8a16b4a8d82776f9afc19a7d8186e446b0e952ca9cd5789",
+      "backend/app/common.py": "68135890613538a8a53aed79d05197a69a50392d64222bec8f3801394756e95c",
+      "backend/app/events.py": "9e13928d52bb57b10fc037032504d28ce5dfebbc9aaac99f37113357237db00a",
+      "backend/app/gateway.py": "f53d6d5a6e4a590dcdbe400986b1ae4319346114385bf154412d5829cdc6b7ac",
+      "backend/app/graphql_gateway.py": "c49d366e674e1d90e3a2077f85852643a5d4668b13281cf83ca092951ad33405",
+      "backend/app/inventory.py": "fe40c34cffe03cf0ef29e7d45e61eb4d6add19eba8d5777c4c038f0edd036488",
+      "backend/app/messaging/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "backend/app/messaging/consumidor.py": "8acdcf985b698500a73710cef111c21173f0f5da1c1ead75162a814208da8651",
+      "backend/app/messaging/productor.py": "ded5a507bf768d9246bd946316569efc429b61aa75613005dc4226c6645818a8",
+      "backend/app/orders.py": "9625413e2b638b351073ecdfdc0fc87aa46d947a9301aee52f06e4cd4f1b866d",
+      "backend/app/payments.py": "94989fa91734ab888f9a8cfd465680fe9b6a090d806435224dee7c07db7a6430",
+      "backend/app/secret_manager.py": "36e9c8821f35b86b6355f44db3ae490950688124fb47cfdd0ab7c96561dfcb80",
+      "backend/app/secret_policy.py": "ead470cb93f1fdd839dd452c6523fe228f55fbcf5edea904a09b8167d6363604",
+      "backend/app/secret_probe.py": "e25dd20bfe554d6de96aeeaaaff95f5dd3323b689ed503ca952f25de8ac0f8c9",
+      "backend/Dockerfile": "8a07ff8e268e04b533464ef4536af804d11ded5b1dbbb71463e933270014f89c",
+      "backend/requirements.txt": "164dc38c1161da45827a927dfadbf15975240aea47e978b37d5c3c3d6e54a5ff",
+      "compose.yaml": "a97606dbca31cfad8a0c4f032e2b40884d6c15a6e8e7b20d2f1a349c7583c9ed",
+      "frontend/administracion.html": "668c1c42186880353c027d852a974577fdac76e42fb80ee2c60059ab2f0165cc",
+      "frontend/catalogo.html": "97ca5dd3992f0f5f20bee04df2f40967222b481c7e2cef05cf83f509b3dcb609",
+      "frontend/confirmacion.html": "ec30e10b5fb10b961ef24eea01da76ac75979c8d57175026d2947e358e7e0093",
+      "frontend/css/administracion.css": "05657fdcf7880fec84796df77a2f7463646b467d6e1892f3a71da4d59970c529",
+      "frontend/css/mi-cuenta.css": "8143fafdafc846e9d5591baf6432a6a3d25c7ac5ce96cb08cb1b7dd566a064c5",
+      "frontend/css/style.css": "78b25eb693e59f256bb37ad56180b0785a135fe35884e528022de50255f187e1",
+      "frontend/Dockerfile": "a707bdd129bd70cb9dfa500d8e4053c956e93df813c1af26394ef169b78633db",
+      "frontend/historial.html": "da4645daa4f4b8e6888673c7b80ed74c19a26736f4e1596106b0bcf1048c2e83",
+      "frontend/img/hero-arreglo.jpg": "8a0666e00808651a0c507d5900a23033c38dbf1728dae1b3a43366876390f98d",
+      "frontend/img/orquidea.jpg": "83974b84feee790c3dfdefec60739c502a425f6ec881ae0ea718e83461106537",
+      "frontend/img/ramo-aurora.jpg": "8a0666e00808651a0c507d5900a23033c38dbf1728dae1b3a43366876390f98d",
+      "frontend/img/ramo-silvestre.jpeg": "9e54fa241cc5d772dfb865b24e731ccdc00389f7a0f804e22e3e21d64b063f68",
+      "frontend/img/ramo-vida-nueva.jpg": "c7e974db723a39d98070d70c7b7b9db32228e4b4f3a555b3e052d3a0c5968f72",
+      "frontend/img/suculenta.jpg": "54e0cc93444a0a3c29fee5165be6dd43b7bb7f6c0a6c4016f88fcc7382ab6ec1",
+      "frontend/index.html": "8af773670c1699256c9c1f9eb14d2562c886280fbf2cd7d845f7f196b34b7eeb",
+      "frontend/js/administracion.js": "857dcaaf54d2dc57a870923067d93336c76936a51f483640384a7f77db670e17",
+      "frontend/js/catalogo.js": "bfbafde4302b38e1df60547c68e9496b3e8721acea331f98cf9bad653b1e2c47",
+      "frontend/js/confirmacion.js": "c9b3f9899ddd707afcef4430ce88f4c9d6a20f2dfd9c17ab5154e173d6487668",
+      "frontend/js/historial.js": "364921b2e1fa6b6bd84e8c059b1054d5d1b1ca83946af46d74416ccc8a7cdd28",
+      "frontend/js/main.js": "afec0ccd3b9637e0102ed55cb278ab746b4b11c93e3f4fe598e2347497e7987c",
+      "frontend/js/mi-cuenta.js": "e222efab1e2e736714efc2c53fb50d049dc8c7682573910bd4fe5dd50422d5be",
+      "frontend/js/pedido.js": "768fcc898f0cd8cda4dd8266a7ae28f211e9ef86173199f683462eaa76350491",
+      "frontend/js/session.js": "fed689836ae8265c313d29525651b20f154d11637bdd40b15ea1065cd24346f7",
+      "frontend/mi-cuenta.html": "d265feacb0da04b25faf32d76def35a13b342642f53529737cb22a098ce2d27f",
+      "frontend/pedido.html": "df39aa04e108743ba18aa67b822b148a720d525ce1a6ab0ca52a71f28e54e10a",
+      "mongo-init/create-users.sh": "977dece8dd057dafc856b51066e53cfe2639e50867011e4d4044302bcf17c6b6",
+      "mongo-init/ensure-analytics-user.sh": "8b23fc9a82a4613792644f9f615297ac3b8498f3855dcfc19bf5f3dd39c75bcd",
+      "rabbitmq/Dockerfile": "042065c4e032ae58d289f9e68cbb46fcbea1d659afded73fd45bedc86e2be4f0",
+      "rabbitmq/start.sh": "634470be4a4c354bf9c4f35d8f72380e0104918c19c119788f26866c1ad2edb6",
+      "scripts/control_rc1.py": "bbdfc5ff0274c33de6dd7ae2e83c8e47c45a30ce1246a7d8d867ac85c1ccaf8c",
+      "scripts/control_rc1_p07.py": "f382f49c8282b32a85fe443e1393fb1abe55ba88e40fc6af4080e4142048e14d",
+      "scripts/init_secrets.py": "15c0e72c774f1f6bb0944e266c9f8a2e3866374d51fef8d7201429e09a0fe929",
+      "scripts/requirements.txt": "9acec702bfaf66f1a3a28f873a6123d3bb796f9a8fc7cced7be7f81647070517",
+      "scripts/smoke_test.py": "58a9df119bcbbc5f47e0d736a2956f5f61eb806dcbb9da6022ee349e5f6c1657",
+      "scripts/smoke_test_stage2.py": "73f4b389ff02ca1f305602d4e91ce7365c176b57bad7cd9f94f99f1768987840",
+      "scripts/validar_admin_i4.py": "b0f61b25cc80d8cdd39dab87baddccb17fb2063e93217995195df19d69998774",
+      "scripts/validar_catalogo_i1.py": "f9063d8050c70554e636e90dc0824331844b11ad59946a65b7a0f8ee869907bf",
+      "scripts/validar_compra_i3.py": "a5bd5ea69121a0688cec093942aef0606c759bb8f632f6c18e5463c3228b5545",
+      "scripts/validar_cuenta_i2.py": "aaa38ea746a9623191bfc660111f528f7ac6ee32da03e47f2d6cda7c1c0dd526",
+      "scripts/validar_seguridad_i5.py": "f3724b4618f45eb0015553ec9ed5e38e4ea7efccff3ce8b0459ba2756b63287c",
+      "tests/frontend/catalogo_aislado.py": "108771394a0f942ac93043897e2c7422c48deb2078015c69edc40377deb84663",
+      "tests/frontend/catalogo_dom.py": "228a87bbf2a2a646d101b5404e99f68a60091fc6fe484cdf3ee5fa6696c71b57",
+      "tests/frontend/session_aislada.js": "4b5d91fef3da4f5e726f588c33fd9bf648fc5102497ec89882f7867766031d8d",
+      "tests/test_event_contracts.py": "a6b70780fd075fd8378c778d89be810d5fcf33b60310eb31a98b23134289bf6c"
+    },
+    "estado": {
+      "services": {
+        "analytics": {
+          "image": "sha256:4f5f399f0f53413ce30330a6c6e0ce59e9010c8f860b7f0d679a6e39091c3785",
+          "status": "running",
+          "exit": 0
+        },
+        "analytics_consumer": {
+          "image": "sha256:bbbcc8ae55eba77f5e9aeb01ef22d97c87e50ca0b60794b3744ea32a752be315",
+          "status": "running",
+          "exit": 0
+        },
+        "auth": {
+          "image": "sha256:db14c268770323c8a7f6c5980b4b999be1ad52ed96c70b1454671bd2b4cf7a6d",
+          "status": "running",
+          "exit": 0
+        },
+        "broker": {
+          "image": "sha256:8592526852ca26e46f1056b97f283bd865ae676922dbc85a9c172ae697cd69bb",
+          "status": "running",
+          "exit": 0
+        },
+        "clients": {
+          "image": "sha256:6b2f6ae6ab47760fe0c671d501b77d7e98ac96d1e3c346e83466fbd8d3ac6076",
+          "status": "running",
+          "exit": 0
+        },
+        "frontend": {
+          "image": "sha256:fecacaa736d9aa6b88b8f5b763a8cf395ab695da9aceb96511b7c4535fd0ad7b",
+          "status": "running",
+          "exit": 0
+        },
+        "gateway": {
+          "image": "sha256:acc7878827871c8ac2d6c8562e713b778e8c48ff217246d700f4b0740ea8de93",
+          "status": "running",
+          "exit": 0
+        },
+        "graphql": {
+          "image": "sha256:e465d35847d5c002145983b76c9988287fda3a697c1a407b50f23716544a1c43",
+          "status": "running",
+          "exit": 0
+        },
+        "inventory": {
+          "image": "sha256:d5a12bbced22581eed116ed93e8ec1afe6edef6616f897bd240ee2167a4c351f",
+          "status": "running",
+          "exit": 0
+        },
+        "mongo": {
+          "image": "sha256:26b17a5869d6b08291248ebc6bc3b8f07c769cfd855a3c28295650c9c93fdbfe",
+          "status": "running",
+          "exit": 0
+        },
+        "mongo_provision": {
+          "image": "sha256:26b17a5869d6b08291248ebc6bc3b8f07c769cfd855a3c28295650c9c93fdbfe",
+          "status": "exited",
+          "exit": 0
+        },
+        "order_producer": {
+          "image": "sha256:5a4c3c85d7b0cbaf5a1b44e9ebcb645df0d104b2b23d6ae81b14bd7d1759535b",
+          "status": "running",
+          "exit": 0
+        },
+        "orders": {
+          "image": "sha256:01f467a270d8bc1548d8c38a1ed0ab8210c77c21b3726d0b851bb809e2dec9ca",
+          "status": "running",
+          "exit": 0
+        },
+        "payment_producer": {
+          "image": "sha256:aefc8b456288d5e4fd9a12ce086b505e604521b6ba3cc8d73b30697382f23551",
+          "status": "running",
+          "exit": 0
+        },
+        "payments": {
+          "image": "sha256:e53d645b7814ff6ba0566e1ecabc9a940e9f15d39e1a1a94c5ea02db37f9c7ca",
+          "status": "running",
+          "exit": 0
+        },
+        "secret_manager": {
+          "image": "sha256:81e287de2c322b0a03b4df2455031bb0476d16445b4287e852281fc367f12405",
+          "status": "running",
+          "exit": 0
+        }
+      },
+      "ttl_env": "1800",
+      "catalogo": [
+        {
+          "id": "arco-ceremonia",
+          "stock": 20,
+          "precio": 189990
+        },
+        {
+          "id": "caja-atardecer",
+          "stock": 20,
+          "precio": 27990
+        },
+        {
+          "id": "caja-terracota",
+          "stock": 20,
+          "precio": 24990
+        },
+        {
+          "id": "centro-boda-clasica",
+          "stock": 20,
+          "precio": 45990
+        },
+        {
+          "id": "orquidea-phalaenopsis",
+          "stock": 20,
+          "precio": 32990
+        },
+        {
+          "id": "ramo-aurora",
+          "stock": 20,
+          "precio": 18990
+        },
+        {
+          "id": "ramo-silvestre",
+          "stock": 20,
+          "precio": 15990
+        },
+        {
+          "id": "ramo-vida-nueva",
+          "stock": 20,
+          "precio": 21990
+        },
+        {
+          "id": "suculenta-maceta",
+          "stock": 20,
+          "precio": 9990
+        }
+      ]
+    },
+    "original_inicio_sha256": "cc9911b679d9d5b3e80d381d731d32a9ebd1cac791a493c9443325a15ed179b9",
+    "original_resumen_sha256": "6ae7d5774ebf0e481987cba8d16fa368facac7c9aca49093ecdc20ad3768c864",
+    "original_csv_sha256": "fff094343120ce21367d717863327337fc27aa4a7bf017bfb04bc65eed8b4236",
+    "original_registros_sha256": {
+      "RUN120": "215762ff2696d2dd50bed289552805b8f243be36f72a0dc5bf0d1ed1c32ac5ab",
+      "RUN121": "c7d898d048802a9c6df155735499aadc149d8bd114032e00ff95be9eb72fddb9",
+      "RUN122": "6a446593ed15448341a2797f79b254822e4511c811288a4c68a70f0c06762271",
+      "RUN123": "d60dfa7a68624edbe81f09b645bbda9fbc687a48307c9c56757b252be52926c6",
+      "RUN124": "033d2ee9f5ce73f00dada80d155787c23ff16bd45de9aca348c2d073d2084330",
+      "RUN125": "ad8ef2422e5f2f0c85e7ef296ba4ef07cdccdcdf065e527e8f6dec5963ebf13b",
+      "RUN126": "899c262eb0023ddbbecd8077a6ade95ce31fbea8aa7d0e0056eb3d6739f6b6c0",
+      "RUN127": "c90925cac3da44a47de420eedcaf47d4688ef3089d948416908c055bab13fda5",
+      "RUN128": "cd5f7efb6ad2178a7350be14c4a7930df20b70fb761c67b6fe22d8c412b692d3",
+      "RUN129": "7c603ac6d52c3895be57bb8ecfb88de6cda8fd0e9c6e2507c94883937edfbc33",
+      "RUN130": "f66006790b2ac3b05c1cfc397866c5606b77e246955b81057fa8769c48df5a26",
+      "RUN131": "9350227ded208705c04a5a26fae220105c48bec84a4814d56ad2a5de6ab50f60",
+      "RUN132": "6bca84f2085b4b8ecf95ac60d2cbe6526dabcc72c1def1a66a3f90c55301eb0e",
+      "RUN133": "2323ccccd95e301131c485dce8c293a0c2c45e1f4bdf5212f9044d01af692d52",
+      "RUN134": "c5a4c6b3e89c24b2ad7014ab8b9fb31977c63d55eaf4ffc7065595d216e171fa",
+      "RUN135": "b0d5f8b657107e8b8a7bf9963d9aa3d9a167499158cce1af73e4f4b2b7c72342",
+      "RUN136": "c6ed19042a9048be14f83161ee8a7104b3cefa560d7a952f82a30c2bc8ea33da",
+      "RUN137": "fbc756e9bd69a0475be99ad18b47d534afc3ee7b7d57c6d6697f18d1cf2b2d91",
+      "RUN138": "6b794fd0bf9c996087d9a381d341907b77ee8d643028804d2d168494e35907b4",
+      "RUN139": "57fb42241ee77d457503bd0ba3a96b0875211ffbbb76a0a7bb9e5c6348912da8",
+      "RUN140": "7d4e4805e9f59960896c70b0cadfd57d537c81f4856daf63778d06bb46118f91",
+      "RUN141": "899632b5f39de48d170207696f979e32dc8a40d31d7a97c07f0ebb1149a0114e",
+      "RUN142": "c0f994b0c010388eacde773b5f0f342cf6f5d286458d9bcde044c20d3f8c0a5c",
+      "RUN143": "23979b110c653fe8729bda314239e472c1869fd4cd1685d5c0b35c7c5f2be22a",
+      "RUN144": "378217cda7c35897bbf07573ea816d94739b14d7aeea087513da59d58453c457",
+      "RUN145": "6b8b94e4a438ab1c2af5b87a61bfaaa83022e875a0242c142c93d531beba5163",
+      "RUN146": "dbcef97909290b776a13f402c9f91a27f3ff8a5cc965d46553518e1243e42d65",
+      "RUN147": "735f1df51f4804c5b15c13e1df97701c024eff8214adf4897527436648915d63",
+      "RUN148": "9b8184cee41e5910e03727a711fbca743f5038bb31196bc6ad7c4051ff043265",
+      "RUN149": "25d0cf689c201fab7aaf569f59364394fd69e0b2c9207dfb562198f2ee506a7a",
+      "RUN150": "746406c0496b076d1450b4b057b94df05c086d35ef5926519efd93337b71f72e",
+      "RUN151": "9eb55fc4862e3d075f756ad543da008608ec15a89eeb70b94cb47cf927e80b68",
+      "RUN152": "c0da6f3f2301bee6911e9a7ac03810081a2dfa270bb183d6fcb3903cbf9bb9fa",
+      "RUN153": "6ce7c4d99d960ffc3bb5b7fe8587b5f662bdfcb2de4b0c5e5ca5634589bd5e56",
+      "RUN154": "b695806e0f9bd27b3ed4098257e0653a159ba677f1b5b46295bffa00f4152093",
+      "RUN155": "11ac19750fe825eeec380b01df3db7fc9941cd2112bd44dc39698679eeab91b4",
+      "RUN156": "2c7322372da13a7c7b06c040a7ce6743418e23f30727942110162a70785cd186",
+      "RUN157": "2d203c439fa608ed40cc7a6078e0f22b6fe8f1cfd0d53467c68fd0b79c8061fe",
+      "RUN158": "297e0f819db22ab6706366918edf2eef3b2549c21462c64072292e95fb0cbe1a",
+      "RUN159": "872124175470cc0991f49d8e7abd07d993eacb5062cee97f32bc465b13b13acf",
+      "RUN160": "0bba4cdcad4fa1dad16615b9803e42d01c0c91f79f2a883791a1eff45559a331",
+      "RUN161": "a779aad00012f5cd2f4716f3c19b5fdf5d259d42262058beadc8c2e69c9f575b",
+      "RUN162": "f7eeffd184e64a29233765c556eeae159b100c2e66c4c45d23aa739e201e584c",
+      "RUN163": "0b0cb767c93bad0c8480040d892fa328d64bd9c3fa30ae46a24c78c41b7eb98f",
+      "RUN164": "378964637324f4713e9f817516e63f0650e4be2e832a578f12d3dce01e363ee2",
+      "RUN165": "cfc9a1b863296e220455891895ff743a381ee6710794f0a77c54a9b976bb9e5f",
+      "RUN166": "f29a7df3e4daeae7ee13d36b61c4c7ecfbad9cce601033b0b454fcd1a5d67ac9",
+      "RUN167": "ee24f3c6ff0e0afabc6b0013e9eaca74501f9502dd808150cd84582649805062",
+      "RUN168": "b57c58c333de275fcc0494102725d5721cc8dedd9e28cf8f5a2b32761b76e7b5",
+      "RUN169": "cc31e40ca36a081046d62e1818cb3be00bdbe9622a512ebc77d5ac152c47e686",
+      "RUN170": "d27ba571153ebed1ca6cc6d1138bd1d7cc4a3c2dce98473e40a0ff1eeef77ee2",
+      "RUN171": "5521b9cf079ba30b696265f8c2ec5d4cc2c506dfe0d75b115c4fb66a75e12211",
+      "RUN172": "e1bf690e1928196b9bb762d7f763441c166c601b3daf8f053b42be70f67598ef",
+      "RUN173": "8d0b2ffe5ed66f4bad3c84fb1e490c04eac494c7974337b27701fe705894da2e",
+      "RUN174": "82edf5017650278672531d43052478b772ba8b387d907adbecbe54f5cbdd1829",
+      "RUN175": "96855741e9635a6040a49f059f91ef65e637b93408ed38179d7f4e17e5088fd5",
+      "RUN176": "4a3a47f58414881e6804226e2d3b36a82714fe5e1626a30710f71912d06b8e04",
+      "RUN177": "38f19df9427a686fe63a8f951120fd9610758ae3a6cafa0cc8ccd291ab0c246b",
+      "RUN178": "2ff7e9061e7affae8b84c74a63dbfc138a0c1de4a3cff92ec7e149e3e971da03",
+      "RUN179": "c3a0b676692b227feac688acb6fc9856a710afee663dd8403ef00cef3c0cb7f2",
+      "RUN180": "acbbab499b4ac4f7861c36c78debf06494f8a9ab73f47fd410184bd0123e42a5",
+      "RUN181": "56052bee00615641bb6f362e1ba76a07770f591a6a8a5ae681858389fefbfafe",
+      "RUN182": "5824d361f99669583408533ed9f082c856a7cde1d40d64cca928fce96510a827",
+      "RUN183": "29ac100c986a8bbb4135896d0008919470de7fc8306b8229b51a00da967afdb4"
+    }
+  },
+  "fecha": "2026-12-08T10:47:10.928975-03:00",
+  "instrumento_sha256": "71eb77a30af7bb58fb3febcacdf4146be8925aa47ae17f9f6f4858a77c92e98d"
+}

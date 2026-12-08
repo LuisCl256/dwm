@@ -1,0 +1,14 @@
+[
+  {
+    "event_id": "6e8759f9-4527-4641-be5e-802c3a0e3823",
+    "event_type": "order.created",
+    "total": 1000,
+    "items": [
+      {
+        "product_id": "ramo-prueba-u3-71de1cbeef",
+        "quantity": 1,
+        "subtotal": 1000
+      }
+    ]
+  }
+]

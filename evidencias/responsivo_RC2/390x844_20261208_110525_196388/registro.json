@@ -1,0 +1,52 @@
+{
+  "version": "U3-RC2",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "ejecutor": "Luis",
+  "fecha": "2026-12-08T11:05:25.196704-03:00",
+  "navegador": "159.0.8154.6",
+  "estado": "fallida",
+  "medidas": [
+    {
+      "viewport": 390,
+      "documento": 390,
+      "body": 390,
+      "alto": 844,
+      "pantalla": "inicio_menu",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 390,
+      "documento": 390,
+      "body": 390,
+      "alto": 844,
+      "pantalla": "inicio",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 390,
+      "documento": 390,
+      "body": 390,
+      "alto": 844,
+      "pantalla": "catalogo_menu",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 390,
+      "documento": 390,
+      "body": 390,
+      "alto": 844,
+      "pantalla": "catalogo_busqueda",
+      "control_dentro": true,
+      "sin_desborde": true
+    }
+  ],
+  "restauracion": "stock 20; datos ficticios conservados",
+  "limitacion": "Emulación de viewport, no dispositivo físico; capturas y revisión humana pendientes.",
+  "observado": "catálogo: Error"
+}

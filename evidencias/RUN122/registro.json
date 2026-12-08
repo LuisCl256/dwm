@@ -1,0 +1,24 @@
+{
+  "RUN": "RUN122",
+  "prueba": "P03",
+  "criterio": "CA01",
+  "version": "U3-RC1",
+  "fecha_hora": "2026-12-07T21:51:13.248718-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "visitante",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "esperado": "502 con mensaje y sin tarjetas obsoletas; reintento 200 y 9 tarjetas tras iniciar Inventory",
+  "correlaciones": [
+    "e931d5d88ea7",
+    "bb9777cdf4bd"
+  ],
+  "observado": "502, mensaje visible, cero tarjetas; reintento HTTP 200, nueve tarjetas",
+  "limitacion": "Control de viewport, no dispositivo físico; revisión de evidencias pendiente"
+}

@@ -1,0 +1,11 @@
+{
+  "status": 201,
+  "trace": "60cc95ec92a5",
+  "body": {
+    "id": "6ffdd91b-3fab-4d33-a606-6de54266cc63",
+    "nombre": "Cliente Ficticio I4",
+    "role": "client",
+    "activo": true
+  },
+  "hash_expuesto": false
+}

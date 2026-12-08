@@ -1,0 +1,30 @@
+{
+  "RUN": "RUN049",
+  "prueba": "P07",
+  "criterio": "CA04",
+  "version": "U3-I3",
+  "revision_prueba": "1.2",
+  "fecha_hora": "2026-12-07T20:00:52.545261-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "cliente ficticio",
+  "esperado": "UI y HTTP 422 sin mutación",
+  "estado": "fallida",
+  "observado": "Paso pedido: AssertionError; revisar registros",
+  "correlaciones": [
+    "31c4c69dbf7f",
+    "67300c7b8560",
+    "891b590b173d",
+    "fea30daa20f7",
+    "d169d1ae16ce"
+  ],
+  "limitacion": "Restauración lógica de stock; registros ficticios conservados. Revisión humana pendiente.",
+  "diagnostico": "tiempo de espera agotado",
+  "restauracion": "stock 20; pedidos cancelados y pagos ficticios conservados"
+}

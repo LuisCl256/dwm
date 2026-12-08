@@ -1,0 +1,29 @@
+{
+  "RUN": "RUN032",
+  "prueba": "P19",
+  "criterio": "CA13",
+  "version": "U3-I3",
+  "fecha_hora": "2026-12-06T14:53:22.039783-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "cliente ficticio",
+  "esperado": "cliente B no accede ni modifica pedido/pago de A",
+  "estado": "fallida",
+  "observado": "Paso pedido: Error; revisar registros",
+  "correlaciones": [
+    "77863c76f8a2",
+    "0035fd9e0960",
+    "f33098a8fa75",
+    "d9d3497bca27",
+    "c714cd69c3e3",
+    "aa2248c0fb20"
+  ],
+  "limitacion": "Restauración lógica de stock; registros ficticios conservados. Revisión humana pendiente.",
+  "restauracion": "stock 20; pedidos cancelados y pagos ficticios conservados"
+}

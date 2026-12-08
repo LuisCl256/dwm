@@ -1,0 +1,24 @@
+{
+  "RUN": "RUN072",
+  "prueba": "P01",
+  "criterio": "CA01",
+  "version": "U3-I3",
+  "fecha_hora": "2026-12-07T20:20:33.936907-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "emulacion": true,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "visitante",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "esperado": "GET 200, 9 productos, Aurora 18990 CLP y stock 20; recarga y lectura independiente",
+  "correlaciones": [
+    "22326c77b084",
+    "00eb4a3567e8"
+  ],
+  "observado": "GET 200, 9 productos, precios y stock coinciden; recarga y consulta independiente correctas",
+  "limitacion": "Control de viewport, no dispositivo físico; revisión de evidencias pendiente"
+}

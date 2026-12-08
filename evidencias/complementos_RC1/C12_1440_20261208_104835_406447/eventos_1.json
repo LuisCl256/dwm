@@ -1,0 +1,19 @@
+[
+  {
+    "event_id": "153fd507-696b-43f0-b000-7b26a4eed1a4",
+    "event_type": "payment.approved",
+    "total": 37980
+  },
+  {
+    "event_id": "b7b2b77a-0f99-4a02-9df8-49fad07a3b3b",
+    "event_type": "order.created",
+    "total": 37980,
+    "items": [
+      {
+        "product_id": "ramo-aurora",
+        "quantity": 2,
+        "subtotal": 37980
+      }
+    ]
+  }
+]

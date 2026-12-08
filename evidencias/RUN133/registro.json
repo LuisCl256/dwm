@@ -1,0 +1,31 @@
+{
+  "RUN": "RUN133",
+  "prueba": "P15",
+  "criterio": "CA03",
+  "version": "U3-RC1",
+  "fecha_hora": "2026-12-07T21:52:35.522901-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "emulacion": true,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "visitante/cliente",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "esperado": "PATCH 200; nombre y teléfono persistentes tras recarga y nueva sesión",
+  "observado": "PATCH 200; nombre y teléfono persistentes tras recarga y nueva sesión",
+  "correlaciones": [
+    "d2893cfc00f1",
+    "3e2fde098d84",
+    "f20c30b2cdcb",
+    "b85ec13af3f4",
+    "8796811a35b2",
+    "af1446e012d0",
+    "030be06b4e5c",
+    "51029564934d"
+  ],
+  "fixture": "u3i2-4c9c16602ccc4969@example.org",
+  "limitacion": "Cuentas ficticias nuevas, no eliminadas automáticamente; revisión humana pendiente; emulación de viewport"
+}

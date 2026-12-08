@@ -1,0 +1,23 @@
+gateway-1             | INFO:     [VIDEO Gateway] trace=c10a8030c69b enrutando POST /internal/login al backend Clients
+gateway-1             | INFO:     [VIDEO Gateway] trace=c10a8030c69b respuesta backend Clients HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=c10a8030c69b credenciales confirmadas por Clients; JWT emitido rol=admin
+gateway-1             | INFO:     [VIDEO Gateway] trace=9fabcd816bc2 recibió GET /api/clients/clients/me
+gateway-1             | INFO:     [VIDEO Gateway] trace=9fabcd816bc2 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=9fabcd816bc2 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=9fabcd816bc2 enrutando GET a backend=clients ruta=/clients/me
+gateway-1             | INFO:     [VIDEO Gateway] trace=9fabcd816bc2 backend=clients respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=1fa75db0c8c2 recibió GET /api/analytics/analytics/summary
+gateway-1             | INFO:     [VIDEO Gateway] trace=1fa75db0c8c2 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=1fa75db0c8c2 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=1fa75db0c8c2 enrutando GET a backend=analytics ruta=/analytics/summary
+gateway-1             | WARNING:  trace=1fa75db0c8c2 backend=analytics no disponible HTTP=502
+gateway-1             | INFO:     [VIDEO Gateway] trace=85cd33025dd2 recibió GET /api/analytics/analytics/summary
+gateway-1             | INFO:     [VIDEO Gateway] trace=85cd33025dd2 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=85cd33025dd2 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=85cd33025dd2 enrutando GET a backend=analytics ruta=/analytics/summary
+gateway-1             | INFO:     [VIDEO Gateway] trace=85cd33025dd2 backend=analytics respondió HTTP=200
+clients-1             | INFO:     [VIDEO Backend Clients] trace=c10a8030c69b token interno validado; SELECT flor_clients.clients para login
+clients-1             | INFO:     [VIDEO Persistencia] trace=c10a8030c69b MongoDB find_one correcto; Argon2id verificado
+clients-1             | INFO:     [VIDEO Backend Clients] trace=9fabcd816bc2 JWT RSA validado en backend; rol=admin
+clients-1             | INFO:     [VIDEO Persistencia] trace=9fabcd816bc2 MongoDB find_one flor_clients.clients por usuario autenticado
+clients-1             | INFO:     [VIDEO Persistencia] trace=9fabcd816bc2 MongoDB consulta de perfil correcta

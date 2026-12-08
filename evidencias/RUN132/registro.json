@@ -1,0 +1,26 @@
+{
+  "RUN": "RUN132",
+  "prueba": "P14",
+  "criterio": "CA02",
+  "version": "U3-RC1",
+  "fecha_hora": "2026-12-07T21:52:33.855407-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "emulacion": true,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "visitante/cliente",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "esperado": "401 credenciales incorrectas y GET protegido sin sesión 401",
+  "observado": "401 credenciales incorrectas y GET protegido sin sesión 401",
+  "correlaciones": [
+    "d3b64243cfc1",
+    "4df00b7bfc8d",
+    "a8e4902315ad"
+  ],
+  "fixture": "u3i2-5eff71c65d364b07@example.org",
+  "limitacion": "Cuentas ficticias nuevas, no eliminadas automáticamente; revisión humana pendiente; emulación de viewport"
+}

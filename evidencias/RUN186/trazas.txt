@@ -1,0 +1,8 @@
+gateway-1    | INFO:     [VIDEO Gateway] trace=a300e83893e8 recibiÃ³ GET /api/inventory/products
+gateway-1    | INFO:     [VIDEO Gateway] trace=a300e83893e8 enrutando GET a backend=inventory ruta=/products
+gateway-1    | INFO:     [VIDEO Gateway] trace=a300e83893e8 backend=inventory respondiÃ³ HTTP=200
+gateway-1    | INFO:     [VIDEO Gateway] trace=42ec466ce97e recibiÃ³ GET /api/inventory/products
+gateway-1    | INFO:     [VIDEO Gateway] trace=42ec466ce97e enrutando GET a backend=inventory ruta=/products
+gateway-1    | INFO:     [VIDEO Gateway] trace=42ec466ce97e backend=inventory respondiÃ³ HTTP=200
+inventory-1  | INFO:     trace=a300e83893e8 inventory listado count=9
+inventory-1  | INFO:     trace=42ec466ce97e inventory listado count=9

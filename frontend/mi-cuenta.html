@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi cuenta | Flor &amp; Vida</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/mi-cuenta.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav-bar">
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="catalogo.html">Arreglos</a>
+      <a href="pedido.html">Pedidos</a>
+    </nav>
+    <a href="index.html" class="brand"><span class="brand__name">Flor &amp; Vida</span><span class="brand__tag">Arreglos y decoraciones</span></a>
+    <div class="nav-actions"><a href="mi-cuenta.html" data-account-link class="btn btn--primary" aria-current="page">Mi cuenta</a><button type="button" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button></div>
+  </div>
+</header>
+<main class="account-container">
+  <div class="account-intro">
+    <p class="eyebrow">Cuenta de cliente</p>
+    <h1>Tu espacio en Flor &amp; Vida</h1>
+    <p>Regístrate, inicia sesión y consulta tu perfil. Los datos provienen realmente de nuestros microservicios.</p>
+  </div>
+  <div class="account-grid">
+    <section id="register-card" class="account-card" aria-labelledby="h-registro">
+      <h2 id="h-registro">1. Registrar cliente</h2>
+      <form id="register-form">
+        <label>Nombre<input required name="nombre" minlength="3" placeholder="Cliente de prueba" autocomplete="name"></label>
+        <label>Correo<input required type="email" name="email" placeholder="prueba@example.org" autocomplete="email"></label>
+        <label>Contraseña<input required type="password" name="password" minlength="12" placeholder="Mínimo 12 caracteres" autocomplete="new-password"></label>
+        <button type="submit" class="btn btn--primary">Crear cuenta</button>
+      </form>
+    </section>
+    <section id="login-card" class="account-card" aria-labelledby="h-login">
+      <h2 id="h-login">2. Iniciar sesión</h2>
+      <form id="login-form">
+        <label>Correo<input required type="email" name="email" placeholder="prueba@example.org" autocomplete="username"></label>
+        <label>Contraseña<input required type="password" name="password" autocomplete="current-password"></label>
+        <button type="submit" class="btn btn--primary">Ingresar</button>
+      </form>
+    </section>
+    <section class="account-card account-card--wide" aria-labelledby="h-perfil">
+      <h2 id="h-perfil">3. Mi perfil y sesión</h2>
+      <p id="session-state" role="status">Inicia sesión para consultar tu perfil.</p>
+      <form id="profile-form" hidden>
+        <label>Correo<input name="email" type="email" readonly></label>
+        <label>Nombre<input name="nombre" required minlength="3" maxlength="120" autocomplete="name"></label>
+        <label>Teléfono<input name="telefono" type="tel" maxlength="40" placeholder="+56911112222" autocomplete="tel"></label>
+        <button type="submit" class="btn btn--primary">Guardar cambios</button>
+      </form>
+      <div class="account-actions">
+        <button id="profile-button" type="button" class="btn btn--primary" disabled>Actualizar mi perfil</button>
+        <button id="admin-button" type="button" class="btn btn--outline" disabled>Comprobar acceso administrativo</button>
+        <button id="tamper-button" type="button" class="btn btn--outline" disabled>Comprobar JWT inválido</button>
+        <button id="logout-button" type="button" class="btn btn--outline" disabled>Cerrar sesión</button>
+      </div>
+      <p class="account-hint">La sesión se conserva en esta pestaña al cambiar de página o recargar. Usa únicamente cuentas ficticias en el entorno local. Cerrar sesión elimina la credencial local.</p>
+      <p id="status" role="status" aria-live="polite">Preparado para registrar un usuario de prueba.</p>
+      <pre id="result" aria-label="Resultado de la última operación">Sin solicitudes todavía.</pre>
+    </section>
+  </div>
+<p><a href="historial.html" class="btn btn--outline">Mis pedidos</a> <a href="administracion.html" class="btn btn--outline">Administración (personal)</a></p>
+</main>
+<script src="js/main.js"></script>
+<script src="js/session.js"></script>
+<script src="js/mi-cuenta.js"></script>
+</body>
+</html>

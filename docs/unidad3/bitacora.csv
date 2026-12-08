@@ -1,0 +1,19 @@
+﻿Incremento;Fecha;Versión;Flujo;Diferencia contrato;Cambio;Prueba;Estado;Siguiente acción
+Consolidación;2026-11-29;U3-B0;Transversal;No corresponde;Entrega 2 + parches;Validación estática;Sin ejecución funcional;Formalizar protocolo
+Planificación;2026-11-29;U3-B1;F01–F14;Pendiente integración;Inventario, criterios, pruebas y registros;P01–P32;Planificado;Validar arranque local y revisar protocolo
+Diagnóstico arranque;2026-12-04;U3-B1;Transversal;No corresponde;"Detener proyecto anterior, iniciar B1; Gateway ok, 9 productos";Diagnóstico no E2E;"Conflicto resuelto; acceso visual pendiente";Verificar frontend
+I1;2026-12-04;U3-I1;F01;"desc vs descripcion; falta stock y API";GET público, estados, trazas y DOM seguro;P01–P03;"Control DOM simulado correcto; pruebas reales pendientes";Ejecutar protocolo I1
+I3;2026-12-06;U3-I3;F04–F07 / F13;Formulario local y falta clave de operación;Pedido real, reserva, pago, GraphQL, historial;P04–P12 / P19 / P21;"Implementado; pendiente de ejecución Docker";Validar y repetir regresión
+I5;2026-12-07;U3-I5;F13/F14;Secretos montados directamente y cuentas desactivadas con JWT previo;"Administrador local con ACL; Auth consulta cuenta activa; TTL temporal para pruebas";P18/P29–P32/P24;"Pruebas aisladas correctas; Docker pendiente";Ejecutar y revisar evidencias
+I2;2026-12-06 (registros disponibles);U3-I2;F02/F03/F13;Perfil/gestión de sesión;Registro, login, edición y sessionStorage;P13–P17;"RUN007–016 favorables; posteriores regresiones";Conservar evidencias
+Corrección I3;2026-12-07;U3-I3;F04–F07/F13;Captura HTTP/redirección;Instrumento captura POST antes de navegar;P04–P12/P19/P21;RUN045–068, intermitencia P07 conservada;Regresión RUN069–084
+I4;2026-12-07;U3-I4;F08–F12/F13;Rutas administrativas;Panel, gestión y Analytics;P20/P22–P28;RUN085–101: 11 favorables/6 fallidas;Corregir rutas y sincronización
+I4.1;2026-12-07;U3-I4.1;F12/F13;Rutas Analytics;Segundo segmento analytics y espera de sesión;P20/P27/P28;RUN102–107 favorables;Integrar seguridad
+I5 validación;2026-12-07;U3-I5;F13/F14;ACL de secretos y cuenta activa;Despliegue y pruebas de seguridad;P18/P29–P32;RUN108–119 favorables;RC1
+RC1;2026-12-07;U3-RC1;F01–F14;Sin cambios de aplicación;Huellas, suites y ampliación P07;P01–P32;RUN120–183: 62 favorables, 2 fallidas;Revalidar instrumento P07
+Revalidación;2026-12-07;U3-RC1 / prueba 1.5;F04;Sin cambio de contrato;Eliminar importación local redundante;P07;"RUN184/185 favorables; línea base coincide";Revisión documental
+Consolidación documental;Posterior a campaña del 2026-12-07;U3-RC1;F01–F14;Sin cambio de código;Auditoría de ZIP, respuestas, huellas y capturas;P01–P32;"64 resultados favorables; 4 requisitos parciales por límites de evidencia; INC-008 abierta";Validación complementaria opcional / revisión del equipo
+Complementos;2026-12-08;U3-RC1;F08/F09/F11/F12;Sin cambio de aplicación;"C08 persistencia; C09_11 rol; C12 outbox y transporte";C08, C09_11, C12;"5/5 favorables; línea base coincide";RC2
+Corrección visual;2026-12-08;U3-RC2;Transversal;Sin cambio de contrato;"CSS y Mi cuenta; prueba responsiva";UI01–UI05;"Dos fallos de instrumento; INC-009";Revalidar selector
+Revalidación visual;2026-12-08;U3-RC2 / rev 2.0;Transversal;Sin cambio de aplicación;"Selector inequívoco; nuevo instrumento";UI01–UI05;"2/2 favorables; 66 mediciones sin desborde";Regresión integral
+Regresión y cierre;2026-12-08;U3-RC2;F01–F14;Sin cambio de backend;"64 ejecuciones; auditoría final";P01–P32;"64/64; 68 huellas coinciden; 14 requisitos demostrados en alcance funcional con complementos RC1";Revisión final y presentación de la entrega académica

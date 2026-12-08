@@ -1,0 +1,41 @@
+gateway-1             | INFO:     [VIDEO Gateway] trace=5d6ecb1de017 enrutando POST /internal/login al backend Clients
+gateway-1             | INFO:     [VIDEO Gateway] trace=5d6ecb1de017 respuesta backend Clients HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=5d6ecb1de017 credenciales confirmadas por Clients; JWT emitido rol=admin
+gateway-1             | INFO:     [VIDEO Gateway] trace=ba2dcf5480bf recibió GET /api/clients/clients/me
+gateway-1             | INFO:     [VIDEO Gateway] trace=ba2dcf5480bf solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=ba2dcf5480bf AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=ba2dcf5480bf enrutando GET a backend=clients ruta=/clients/me
+gateway-1             | INFO:     [VIDEO Gateway] trace=ba2dcf5480bf backend=clients respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=e18b13738368 recibió POST /api/inventory/products
+gateway-1             | INFO:     [VIDEO Gateway] trace=e18b13738368 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=e18b13738368 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=e18b13738368 enrutando POST a backend=inventory ruta=/products
+gateway-1             | INFO:     [VIDEO Gateway] trace=e18b13738368 backend=inventory respondió HTTP=201
+gateway-1             | INFO:     [VIDEO Gateway] trace=33f0b336d47d recibió GET /api/inventory/products/ramo-prueba-u3-3adc1e0876
+gateway-1             | INFO:     [VIDEO Gateway] trace=33f0b336d47d enrutando GET a backend=inventory ruta=/products/ramo-prueba-u3-3adc1e0876
+gateway-1             | INFO:     [VIDEO Gateway] trace=33f0b336d47d backend=inventory respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=61e9fa68ae01 recibió PATCH /api/inventory/products/ramo-prueba-u3-3adc1e0876
+gateway-1             | INFO:     [VIDEO Gateway] trace=61e9fa68ae01 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=61e9fa68ae01 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=61e9fa68ae01 enrutando PATCH a backend=inventory ruta=/products/ramo-prueba-u3-3adc1e0876
+gateway-1             | INFO:     [VIDEO Gateway] trace=61e9fa68ae01 backend=inventory respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=10afc1ced8ca recibió GET /api/inventory/products/ramo-prueba-u3-3adc1e0876
+gateway-1             | INFO:     [VIDEO Gateway] trace=10afc1ced8ca enrutando GET a backend=inventory ruta=/products/ramo-prueba-u3-3adc1e0876
+gateway-1             | INFO:     [VIDEO Gateway] trace=10afc1ced8ca backend=inventory respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=763c64b6e223 recibió DELETE /api/inventory/products/ramo-prueba-u3-3adc1e0876
+gateway-1             | INFO:     [VIDEO Gateway] trace=763c64b6e223 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=763c64b6e223 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=763c64b6e223 enrutando DELETE a backend=inventory ruta=/products/ramo-prueba-u3-3adc1e0876
+gateway-1             | INFO:     [VIDEO Gateway] trace=763c64b6e223 backend=inventory respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=60075a4850bf recibió GET /api/inventory/products/ramo-prueba-u3-3adc1e0876
+gateway-1             | INFO:     [VIDEO Gateway] trace=60075a4850bf enrutando GET a backend=inventory ruta=/products/ramo-prueba-u3-3adc1e0876
+gateway-1             | INFO:     [VIDEO Gateway] trace=60075a4850bf backend=inventory respondió HTTP=404
+gateway-1             | INFO:     [VIDEO Gateway] trace=c41715a404ef recibió GET /api/inventory/products
+gateway-1             | INFO:     [VIDEO Gateway] trace=c41715a404ef enrutando GET a backend=inventory ruta=/products
+gateway-1             | INFO:     [VIDEO Gateway] trace=c41715a404ef backend=inventory respondió HTTP=200
+clients-1             | INFO:     [VIDEO Backend Clients] trace=5d6ecb1de017 token interno validado; SELECT flor_clients.clients para login
+clients-1             | INFO:     [VIDEO Persistencia] trace=5d6ecb1de017 MongoDB find_one correcto; Argon2id verificado
+clients-1             | INFO:     [VIDEO Backend Clients] trace=ba2dcf5480bf JWT RSA validado en backend; rol=admin
+clients-1             | INFO:     [VIDEO Persistencia] trace=ba2dcf5480bf MongoDB find_one flor_clients.clients por usuario autenticado
+clients-1             | INFO:     [VIDEO Persistencia] trace=ba2dcf5480bf MongoDB consulta de perfil correcta
+inventory-1           | INFO:     trace=c41715a404ef inventory listado count=9

@@ -1,0 +1,8 @@
+{
+  "status": 401,
+  "url": "http://127.0.0.1:8000/auth/login",
+  "trace": "eb2d94ac1de5",
+  "body": {
+    "detail": "[mensaje de error omitido; consultar HTTP y captura]"
+  }
+}

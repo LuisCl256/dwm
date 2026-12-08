@@ -1,0 +1,34 @@
+{
+  "RUN": "RUN117",
+  "prueba": "P31",
+  "criterio": "CA14",
+  "version": "U3-I5",
+  "revision_prueba": "1.3",
+  "fecha_hora": "2026-12-07T21:32:47.411596-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "emulacion": true,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "cliente ficticio",
+  "esperado": "Trazas Gateway/Auth/Orders/Inventory con un mismo ID, pedido y stock persistentes, URL y artefactos saneados",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "observado": "Trazas Gateway/Auth/Orders/Inventory con un mismo ID, pedido y stock persistentes, URL y artefactos saneados",
+  "correlaciones": [
+    "692de1ec60a5",
+    "cb5018f0c194",
+    "2ff9e3876883",
+    "7e1607f99375",
+    "5b24161f6a2f",
+    "3bfb6c429628",
+    "3f49758d383b",
+    "e40ad6dd39f7",
+    "7d9973fc203a"
+  ],
+  "limitacion": "Restauración lógica de stock; registros ficticios conservados. Revisión humana pendiente.",
+  "pedido": "FV-2026-7E7521D84731",
+  "restauracion": "stock 20; pedidos cancelados y pagos ficticios conservados"
+}

@@ -1,0 +1,8 @@
+{
+  "status": 422,
+  "url": "http://127.0.0.1:8000/api/clients/clients/me",
+  "trace": "ab05f7fbd09d",
+  "body": {
+    "detail": "[mensaje de error omitido; consultar HTTP y captura]"
+  }
+}

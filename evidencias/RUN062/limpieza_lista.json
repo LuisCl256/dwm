@@ -1,0 +1,18 @@
+{
+  "status": 200,
+  "trace": "054ee9e6daa9",
+  "body": [
+    {
+      "items": [
+        {
+          "product_id": "ramo-aurora",
+          "quantity": 2,
+          "subtotal": 37980
+        }
+      ],
+      "numero_pedido": "FV-2026-22C2491E44E7",
+      "estado": "recibido",
+      "total": 37980
+    }
+  ]
+}

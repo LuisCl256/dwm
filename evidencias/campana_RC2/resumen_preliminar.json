@@ -1,0 +1,529 @@
+{
+  "version": "U3-RC2",
+  "fecha": "2026-12-08T11:47:31.200667-03:00",
+  "linea_base_coincide": true,
+  "ejecuciones_validas": 64,
+  "pares_cubiertos": 64,
+  "incidencias_registro": [],
+  "conteos": {
+    "Aprobada preliminar": 32,
+    "Fallida (incluye intermitencia)": 0,
+    "Bloqueada": 0,
+    "Incompleta/no ejecutada": 0
+  },
+  "casos": [
+    {
+      "prueba": "P01",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN186",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN189",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P02",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN187",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN190",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P03",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN188",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN191",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P04",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN202",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN213",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P05",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN203",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN214",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P06",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN204",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN215",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P07",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN205",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN216",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P08",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN206",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN217",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P09",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN207",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN218",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P10",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN208",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN219",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P11",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN209",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN220",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P12",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN210",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN221",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P13",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN192",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN197",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P14",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN193",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN198",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P15",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN194",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN199",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P16",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN195",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN200",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P17",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN196",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN201",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P18",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN244",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN249",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P19",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN211",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN222",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P20",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN231",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN239",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P21",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN212",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN223",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P22",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN224",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN232",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P23",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN225",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN233",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P24",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN226",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN234",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P25",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN227",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN235",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P26",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN228",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN236",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P27",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN229",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN237",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P28",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN230",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN238",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P29",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN240",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN245",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P30",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN241",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN246",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P31",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN242",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN247",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    },
+    {
+      "prueba": "P32",
+      "estado": "Aprobada preliminar",
+      "escritorio": [
+        [
+          "RUN243",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ],
+      "movil": [
+        [
+          "RUN248",
+          "aprobada (preliminar, revisar evidencia)"
+        ]
+      ]
+    }
+  ],
+  "revision_humana": "Pendiente; no constituye indicador definitivo de logro."
+}

@@ -1,0 +1,7 @@
+clients-1  | INFO:     [VIDEO Backend Clients] trace=d5ca912287c2 token interno validado; INSERT flor_clients.clients
+clients-1  | INFO:     [VIDEO Persistencia] trace=d5ca912287c2 MongoDB insert_one completado colección=clients
+clients-1  | INFO:     [VIDEO Backend Clients] trace=e09579b08e7b token interno validado; SELECT flor_clients.clients para login
+gateway-1  | INFO:     [VIDEO Gateway] trace=d5ca912287c2 enrutando POST /internal/register al backend Clients
+gateway-1  | INFO:     [VIDEO Gateway] trace=d5ca912287c2 respuesta backend Clients HTTP=201
+gateway-1  | INFO:     [VIDEO Gateway] trace=e09579b08e7b enrutando POST /internal/login al backend Clients
+gateway-1  | INFO:     [VIDEO Gateway] trace=e0bf140a7bfd recibió GET /api/clients/clients/me

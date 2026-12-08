@@ -1,0 +1,8 @@
+orders-1     | INFO:     trace=cbfde7f6bcae orders persisted pedido=FV-2026-B5D4290AA63F total=37980
+inventory-1  | INFO:     trace=cbfde7f6bcae inventory reserved pedido=FV-2026-B5D4290AA63F
+gateway-1    | INFO:     [VIDEO Gateway] trace=cbfde7f6bcae recibió POST /api/orders/orders
+gateway-1    | INFO:     [VIDEO Gateway] trace=cbfde7f6bcae solicitando validación de JWT a AuthService
+gateway-1    | INFO:     [VIDEO Gateway] trace=cbfde7f6bcae AuthService aprobó JWT
+gateway-1    | INFO:     [VIDEO Gateway] trace=cbfde7f6bcae enrutando POST a backend=orders ruta=/orders
+gateway-1    | INFO:     [VIDEO Gateway] trace=cbfde7f6bcae backend=orders respondió HTTP=201
+auth-1       | INFO:     [VIDEO AuthService] trace=cbfde7f6bcae JWT validado con clave pública RSA; rol=client

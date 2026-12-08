@@ -1,0 +1,29 @@
+{
+  "RUN": "RUN075",
+  "prueba": "P13",
+  "criterio": "CA02",
+  "version": "U3-I3",
+  "fecha_hora": "2026-12-07T20:23:45.411924-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "visitante/cliente",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "esperado": "201 registro, 200 login y perfil, sesión tras navegar/recargar",
+  "observado": "201 registro, 200 login y perfil, sesión tras navegar/recargar",
+  "correlaciones": [
+    "ef2dd9980427",
+    "25a03d883295",
+    "70bab67c75b3",
+    "8a6f4b45e931",
+    "901c82424f14",
+    "8dd6928a391e"
+  ],
+  "fixture": "u3i2-594ac8bc137f4271@example.org",
+  "limitacion": "Cuentas ficticias nuevas, no eliminadas automáticamente; revisión humana pendiente; emulación de viewport"
+}

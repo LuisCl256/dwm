@@ -1,0 +1,29 @@
+{
+  "RUN": "RUN029",
+  "prueba": "P10",
+  "criterio": "CA06",
+  "version": "U3-I3",
+  "fecha_hora": "2026-12-06T14:53:16.791362-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "cliente ficticio",
+  "esperado": "GraphQL agrega pedido y pago, coincide con REST",
+  "estado": "fallida",
+  "observado": "Paso pedido: Error; revisar registros",
+  "correlaciones": [
+    "b68e44073d18",
+    "43a97d4ecdce",
+    "e08fd3358d47",
+    "2cd6890c6557",
+    "65c47b203c27",
+    "0a6281c19378"
+  ],
+  "limitacion": "Restauración lógica de stock; registros ficticios conservados. Revisión humana pendiente.",
+  "restauracion": "stock 20; pedidos cancelados y pagos ficticios conservados"
+}

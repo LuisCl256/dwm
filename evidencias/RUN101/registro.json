@@ -1,0 +1,35 @@
+{
+  "RUN": "RUN101",
+  "prueba": "P20",
+  "criterio": "CA13",
+  "version": "U3-I4",
+  "revision_prueba": "1.1",
+  "fecha_hora": "2026-12-07T20:45:00.497834-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "emulacion": true,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "admin y cliente ficticio",
+  "esperado": "Panel restringido; POST producto y PATCH pago 403, sin efectos",
+  "estado": "fallida",
+  "observado": "P20: TimeoutError; revisar evidencias",
+  "correlaciones": [
+    "61d0acc6dd55",
+    "b268ab9ab7bc",
+    "b244a5aad7c8",
+    "0d30490323a4",
+    "feb98692e6d9",
+    "8f0c7b3a3c58",
+    "19e32ba9b453",
+    "e08cecae9f7c",
+    "610b29700086",
+    "ba35f66b9888"
+  ],
+  "limitacion": "Preparación mediante API; acciones administrativas desde UI, controles negativos directos; datos ficticios retenidos; revisión humana pendiente.",
+  "pedido": "FV-2026-98E6C8B0543F",
+  "restauracion": "Servicios reiniciados si procede; fixtures desactivados/cancelados cuando permitido; eventos y pagos ficticios conservados; P23 entregado consume solo producto de prueba."
+}

@@ -1,0 +1,30 @@
+{
+  "RUN": "RUN150",
+  "prueba": "P07",
+  "criterio": "CA04",
+  "version": "U3-RC1",
+  "revision_prueba": "1.4",
+  "fecha_hora": "2026-12-07T21:55:32.015722-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "emulacion": true,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "cliente ficticio",
+  "esperado": "Teléfono, fecha y cantidad inválidos: UI y HTTP 422 sin mutación",
+  "estado": "fallida",
+  "observado": "Paso P07: UI telefono: UnboundLocalError; revisar registros",
+  "correlaciones": [
+    "06c1dff9a957",
+    "f2daa8373306",
+    "73c8a134b6c3",
+    "9374fcb1eacb",
+    "4ac51d599366"
+  ],
+  "limitacion": "Restauración lógica de stock; registros ficticios conservados. Revisión humana pendiente.",
+  "diagnostico": "sin detalle seguro; revisar archivos y paso",
+  "restauracion": "stock 20; pedidos cancelados y pagos ficticios conservados"
+}

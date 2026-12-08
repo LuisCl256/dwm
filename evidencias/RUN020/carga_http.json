@@ -1,0 +1,116 @@
+{
+  "method": "GET",
+  "url": "http://127.0.0.1:8000/api/inventory/products",
+  "status": 200,
+  "X-Request-ID": "dd492f28cbe9",
+  "body": [
+    {
+      "id": "ramo-aurora",
+      "activo": true,
+      "categoria": "ramos",
+      "color": "#E7B49A",
+      "creado_en": "2026-12-04T19:39:20.192000",
+      "descripcion": "Rosas y ranúnculos en tonos coral, atados con lino natural.",
+      "imagen": "img/ramo-aurora.jpg",
+      "nombre": "Ramo Aurora",
+      "precio": 18990,
+      "stock": 20
+    },
+    {
+      "id": "ramo-silvestre",
+      "activo": true,
+      "categoria": "ramos",
+      "color": "#C9B98C",
+      "creado_en": "2026-12-04T19:39:20.195000",
+      "descripcion": "Flores de campo mixtas, estilo libre y espontáneo.",
+      "imagen": "img/ramo-silvestre.jpeg",
+      "nombre": "Ramo Silvestre",
+      "precio": 15990,
+      "stock": 20
+    },
+    {
+      "id": "ramo-vida-nueva",
+      "activo": true,
+      "categoria": "ramos",
+      "color": "#D9C7A8",
+      "creado_en": "2026-12-04T19:39:20.197000",
+      "descripcion": "Ideal para nacimientos y nuevos comienzos.",
+      "imagen": "img/ramo-vida-nueva.jpg",
+      "nombre": "Ramo Vida Nueva",
+      "precio": 21990,
+      "stock": 20
+    },
+    {
+      "id": "caja-terracota",
+      "activo": true,
+      "categoria": "cajas",
+      "color": "#C98B6B",
+      "creado_en": "2026-12-04T19:39:20.199000",
+      "descripcion": "Arreglo compacto presentado en cerámica artesanal.",
+      "imagen": null,
+      "nombre": "Caja Terracota",
+      "precio": 24990,
+      "stock": 20
+    },
+    {
+      "id": "caja-atardecer",
+      "activo": true,
+      "categoria": "cajas",
+      "color": "#E0A45C",
+      "creado_en": "2026-12-04T19:39:20.202000",
+      "descripcion": "Girasoles y flores naranjas en caja de madera clara.",
+      "imagen": null,
+      "nombre": "Caja Atardecer",
+      "precio": 27990,
+      "stock": 20
+    },
+    {
+      "id": "centro-boda-clasica",
+      "activo": true,
+      "categoria": "bodas",
+      "color": "#AEBBA2",
+      "creado_en": "2026-12-04T19:39:20.204000",
+      "descripcion": "Centro de mesa en tonos blancos y verdes para recepciones.",
+      "imagen": null,
+      "nombre": "Centro de Mesa Boda Clásica",
+      "precio": 45990,
+      "stock": 20
+    },
+    {
+      "id": "arco-ceremonia",
+      "activo": true,
+      "categoria": "bodas",
+      "color": "#94A78C",
+      "creado_en": "2026-12-04T19:39:20.206000",
+      "descripcion": "Arco decorativo completo para ceremonias al aire libre.",
+      "imagen": null,
+      "nombre": "Arco Floral Ceremonia",
+      "precio": 189990,
+      "stock": 20
+    },
+    {
+      "id": "suculenta-maceta",
+      "activo": true,
+      "categoria": "plantas",
+      "color": "#8FA07E",
+      "creado_en": "2026-12-04T19:39:20.210000",
+      "descripcion": "Suculenta de bajo cuidado en maceta de cerámica.",
+      "imagen": "img/suculenta.jpg",
+      "nombre": "Suculenta en Maceta",
+      "precio": 9990,
+      "stock": 20
+    },
+    {
+      "id": "orquidea-phalaenopsis",
+      "activo": true,
+      "categoria": "plantas",
+      "color": "#D8CFC2",
+      "creado_en": "2026-12-04T19:39:20.213000",
+      "descripcion": "Orquídea a elección en maceta decorativa, larga floración.",
+      "imagen": "img/orquidea.jpg",
+      "nombre": "Orquídea Phalaenopsis",
+      "precio": 32990,
+      "stock": 20
+    }
+  ]
+}

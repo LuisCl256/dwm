@@ -1,0 +1,27 @@
+{
+  "version_aplicacion": "U3-RC1",
+  "revision_prueba": "1.5",
+  "fecha": "2026-12-07T23:00:06.615169-03:00",
+  "linea_base_coincide": true,
+  "estado": "Aprobada preliminar",
+  "ejecuciones": [
+    {
+      "RUN": "RUN184",
+      "viewport": "1440x900",
+      "estado": "aprobada (preliminar, revisar evidencia)",
+      "observado": "Teléfono, fecha y cantidad inválidos: UI y HTTP 422 sin mutación",
+      "restauracion": "stock 20; pedidos cancelados y pagos ficticios conservados",
+      "registro": "evidencias/RUN184/registro.json"
+    },
+    {
+      "RUN": "RUN185",
+      "viewport": "390x844",
+      "estado": "aprobada (preliminar, revisar evidencia)",
+      "observado": "Teléfono, fecha y cantidad inválidos: UI y HTTP 422 sin mutación",
+      "restauracion": "stock 20; pedidos cancelados y pagos ficticios conservados",
+      "registro": "evidencias/RUN185/registro.json"
+    }
+  ],
+  "campana_original": "evidencias/campana_RC1/resumen_preliminar.json",
+  "nota": "No reemplaza ni recalifica RUN139/RUN150. Revisión humana de las evidencias pendiente."
+}

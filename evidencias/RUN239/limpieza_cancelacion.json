@@ -1,0 +1,19 @@
+{
+  "status": 200,
+  "trace": "0dcbabde8e75",
+  "body": {
+    "nombre": "Cliente Ficticio I4",
+    "items": [
+      {
+        "product_id": "ramo-prueba-u3-435780fb4f",
+        "nombre": "Ramo prueba U3",
+        "quantity": 1,
+        "subtotal": 1000
+      }
+    ],
+    "numero_pedido": "FV-2026-064FB6E8A7AC",
+    "estado": "cancelado",
+    "total": 1000
+  },
+  "hash_expuesto": false
+}

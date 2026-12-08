@@ -1,0 +1,8 @@
+{
+  "status": 403,
+  "url": "http://127.0.0.1:8000/api/clients/clients",
+  "trace": "63bbaea15c16",
+  "body": {
+    "detail": "[mensaje de error omitido; consultar HTTP y captura]"
+  }
+}

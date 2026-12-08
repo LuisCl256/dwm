@@ -1,0 +1,29 @@
+{
+  "RUN": "RUN025",
+  "prueba": "P06",
+  "criterio": "CA04",
+  "version": "U3-I3",
+  "fecha_hora": "2026-12-06T14:53:09.953805-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "cliente ficticio",
+  "esperado": "mismo ID y una sola reserva al repetir clave/cuerpo",
+  "estado": "fallida",
+  "observado": "Paso pedido: Error; revisar registros",
+  "correlaciones": [
+    "2e867315c6a6",
+    "178ef88c1ff4",
+    "2e709f414380",
+    "20c9fd2c3573",
+    "6f519227cb7a",
+    "67e489fa6cd8"
+  ],
+  "limitacion": "Restauración lógica de stock; registros ficticios conservados. Revisión humana pendiente.",
+  "restauracion": "stock 20; pedidos cancelados y pagos ficticios conservados"
+}

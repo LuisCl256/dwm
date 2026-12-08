@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "url": "http://127.0.0.1:8000/api/clients/clients/me",
+  "trace": "043e12e3a89f",
+  "body": {
+    "id": "3506a5b7-7dee-44aa-8c8c-a1be95eec364",
+    "email": "u3i2-400e5b35cf484dea@example.org",
+    "nombre": "Cliente A de prueba",
+    "telefono": null,
+    "role": "client",
+    "activo": true,
+    "direcciones": []
+  }
+}

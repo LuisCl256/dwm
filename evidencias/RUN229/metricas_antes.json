@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "trace": "49c2ef76834f",
+  "body": {
+    "pedidos_creados": 117,
+    "importe_pedidos_clp": 3593120,
+    "pagos_aprobados": 11,
+    "ingresos_simulados_clp": 232880
+  },
+  "hash_expuesto": false
+}

@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "trace": "a55dd317b351",
+  "body": {
+    "id": "a9544fde-7610-4588-92ee-4ce20fafac1a",
+    "numero_pedido": "FV-2026-032633A0DAF0",
+    "monto": 37980,
+    "moneda": "CLP",
+    "estado": "pendiente"
+  }
+}

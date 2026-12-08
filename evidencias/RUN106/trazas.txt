@@ -1,0 +1,91 @@
+payments-1            | INFO:     trace=1bb7e4b783cb payments persisted pedido=FV-2026-709EBB2FAF64 pago=f285d4a3-2f0c-4d99-8fd1-3570713865a6
+gateway-1             | INFO:     [VIDEO Gateway] trace=69119ff3d8d6 enrutando POST /internal/login al backend Clients
+gateway-1             | INFO:     [VIDEO Gateway] trace=69119ff3d8d6 respuesta backend Clients HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=69119ff3d8d6 credenciales confirmadas por Clients; JWT emitido rol=admin
+gateway-1             | INFO:     [VIDEO Gateway] trace=9b27cb7fbd67 recibió GET /api/clients/clients/me
+gateway-1             | INFO:     [VIDEO Gateway] trace=9b27cb7fbd67 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=9b27cb7fbd67 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=9b27cb7fbd67 enrutando GET a backend=clients ruta=/clients/me
+gateway-1             | INFO:     [VIDEO Gateway] trace=9b27cb7fbd67 backend=clients respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=c7e3857877d8 recibió GET /api/analytics/analytics/summary
+gateway-1             | INFO:     [VIDEO Gateway] trace=c7e3857877d8 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=c7e3857877d8 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=c7e3857877d8 enrutando GET a backend=analytics ruta=/analytics/summary
+gateway-1             | INFO:     [VIDEO Gateway] trace=c7e3857877d8 backend=analytics respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=b41e4fd4b45a recibió GET /api/analytics/analytics/products/top
+gateway-1             | INFO:     [VIDEO Gateway] trace=b41e4fd4b45a solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=b41e4fd4b45a AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=b41e4fd4b45a enrutando GET a backend=analytics ruta=/analytics/products/top
+gateway-1             | INFO:     [VIDEO Gateway] trace=b41e4fd4b45a backend=analytics respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=46e3b7d221c5 recibió GET /api/inventory/products/ramo-aurora
+gateway-1             | INFO:     [VIDEO Gateway] trace=46e3b7d221c5 enrutando GET a backend=inventory ruta=/products/ramo-aurora
+gateway-1             | INFO:     [VIDEO Gateway] trace=46e3b7d221c5 backend=inventory respondió HTTP=200
+orders-1              | INFO:     trace=fe5dcb4dcf7d orders persisted pedido=FV-2026-709EBB2FAF64 total=37980
+gateway-1             | INFO:     [VIDEO Gateway] trace=b392f76ff8cd enrutando POST /internal/register al backend Clients
+gateway-1             | INFO:     [VIDEO Gateway] trace=b392f76ff8cd respuesta backend Clients HTTP=201
+gateway-1             | INFO:     [VIDEO Gateway] trace=488f540c7047 enrutando POST /internal/login al backend Clients
+gateway-1             | INFO:     [VIDEO Gateway] trace=488f540c7047 respuesta backend Clients HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=488f540c7047 credenciales confirmadas por Clients; JWT emitido rol=client
+gateway-1             | INFO:     [VIDEO Gateway] trace=fe5dcb4dcf7d recibió POST /api/orders/orders
+gateway-1             | INFO:     [VIDEO Gateway] trace=fe5dcb4dcf7d solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=fe5dcb4dcf7d AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=fe5dcb4dcf7d enrutando POST a backend=orders ruta=/orders
+gateway-1             | INFO:     [VIDEO Gateway] trace=fe5dcb4dcf7d backend=orders respondió HTTP=201
+gateway-1             | INFO:     [VIDEO Gateway] trace=1bb7e4b783cb recibió POST /api/payments/payments
+gateway-1             | INFO:     [VIDEO Gateway] trace=1bb7e4b783cb solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=1bb7e4b783cb AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=1bb7e4b783cb enrutando POST a backend=payments ruta=/payments
+gateway-1             | INFO:     [VIDEO Gateway] trace=1bb7e4b783cb backend=payments respondió HTTP=201
+gateway-1             | INFO:     [VIDEO Gateway] trace=4b0f0be7b976 recibió PATCH /api/payments/payments/f285d4a3-2f0c-4d99-8fd1-3570713865a6
+gateway-1             | INFO:     [VIDEO Gateway] trace=4b0f0be7b976 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=4b0f0be7b976 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=4b0f0be7b976 enrutando PATCH a backend=payments ruta=/payments/f285d4a3-2f0c-4d99-8fd1-3570713865a6
+gateway-1             | INFO:     [VIDEO Gateway] trace=4b0f0be7b976 backend=payments respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=7153ad622269 recibió GET /api/payments/payments/f285d4a3-2f0c-4d99-8fd1-3570713865a6
+gateway-1             | INFO:     [VIDEO Gateway] trace=7153ad622269 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=7153ad622269 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=7153ad622269 enrutando GET a backend=payments ruta=/payments/f285d4a3-2f0c-4d99-8fd1-3570713865a6
+gateway-1             | INFO:     [VIDEO Gateway] trace=7153ad622269 backend=payments respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=6294b610c35e recibió PATCH /api/payments/payments/f285d4a3-2f0c-4d99-8fd1-3570713865a6
+gateway-1             | INFO:     [VIDEO Gateway] trace=6294b610c35e solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=6294b610c35e AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=6294b610c35e enrutando PATCH a backend=payments ruta=/payments/f285d4a3-2f0c-4d99-8fd1-3570713865a6
+gateway-1             | INFO:     [VIDEO Gateway] trace=6294b610c35e backend=payments respondió HTTP=409
+gateway-1             | INFO:     [VIDEO Gateway] trace=f9b4514be5f7 recibió GET /api/payments/payments/f285d4a3-2f0c-4d99-8fd1-3570713865a6
+gateway-1             | INFO:     [VIDEO Gateway] trace=f9b4514be5f7 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=f9b4514be5f7 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=f9b4514be5f7 enrutando GET a backend=payments ruta=/payments/f285d4a3-2f0c-4d99-8fd1-3570713865a6
+gateway-1             | INFO:     [VIDEO Gateway] trace=f9b4514be5f7 backend=payments respondió HTTP=200
+clients-1             | INFO:     [VIDEO Backend Clients] trace=69119ff3d8d6 token interno validado; SELECT flor_clients.clients para login
+clients-1             | INFO:     [VIDEO Persistencia] trace=69119ff3d8d6 MongoDB find_one correcto; Argon2id verificado
+clients-1             | INFO:     [VIDEO Backend Clients] trace=9b27cb7fbd67 JWT RSA validado en backend; rol=admin
+clients-1             | INFO:     [VIDEO Persistencia] trace=9b27cb7fbd67 MongoDB find_one flor_clients.clients por usuario autenticado
+clients-1             | INFO:     [VIDEO Persistencia] trace=9b27cb7fbd67 MongoDB consulta de perfil correcta
+gateway-1             | INFO:     [VIDEO Gateway] trace=e6bfd9c49f92 recibió GET /api/analytics/analytics/summary
+gateway-1             | INFO:     [VIDEO Gateway] trace=e6bfd9c49f92 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=e6bfd9c49f92 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=e6bfd9c49f92 enrutando GET a backend=analytics ruta=/analytics/summary
+gateway-1             | INFO:     [VIDEO Gateway] trace=e6bfd9c49f92 backend=analytics respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=421acbac0b41 recibió GET /api/analytics/analytics/products/top
+clients-1             | INFO:     [VIDEO Backend Clients] trace=b392f76ff8cd token interno validado; INSERT flor_clients.clients
+clients-1             | INFO:     [VIDEO Persistencia] trace=b392f76ff8cd MongoDB insert_one completado colección=clients
+clients-1             | INFO:     [VIDEO Backend Clients] trace=488f540c7047 token interno validado; SELECT flor_clients.clients para login
+clients-1             | INFO:     [VIDEO Persistencia] trace=488f540c7047 MongoDB find_one correcto; Argon2id verificado
+gateway-1             | INFO:     [VIDEO Gateway] trace=421acbac0b41 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=421acbac0b41 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=421acbac0b41 enrutando GET a backend=analytics ruta=/analytics/products/top
+gateway-1             | INFO:     [VIDEO Gateway] trace=421acbac0b41 backend=analytics respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=93beaa0b2d0c recibió GET /api/orders/orders/FV-2026-709EBB2FAF64
+gateway-1             | INFO:     [VIDEO Gateway] trace=93beaa0b2d0c solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=93beaa0b2d0c AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=93beaa0b2d0c enrutando GET a backend=orders ruta=/orders/FV-2026-709EBB2FAF64
+gateway-1             | INFO:     [VIDEO Gateway] trace=93beaa0b2d0c backend=orders respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=224ec414b932 recibió PATCH /api/orders/orders/FV-2026-709EBB2FAF64
+gateway-1             | INFO:     [VIDEO Gateway] trace=224ec414b932 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=224ec414b932 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=224ec414b932 enrutando PATCH a backend=orders ruta=/orders/FV-2026-709EBB2FAF64
+gateway-1             | INFO:     [VIDEO Gateway] trace=224ec414b932 backend=orders respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=fea2fb1de902 recibió GET /api/inventory/products/ramo-aurora
+gateway-1             | INFO:     [VIDEO Gateway] trace=fea2fb1de902 enrutando GET a backend=inventory ruta=/products/ramo-aurora
+gateway-1             | INFO:     [VIDEO Gateway] trace=fea2fb1de902 backend=inventory respondió HTTP=200
+inventory-1           | INFO:     trace=fe5dcb4dcf7d inventory reserved pedido=FV-2026-709EBB2FAF64

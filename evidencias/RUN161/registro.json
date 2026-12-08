@@ -1,0 +1,39 @@
+{
+  "RUN": "RUN161",
+  "prueba": "P25",
+  "criterio": "CA11",
+  "version": "U3-RC1",
+  "revision_prueba": "1.4",
+  "fecha_hora": "2026-12-07T22:44:45.870249-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "admin y cliente ficticio",
+  "esperado": "Aprobación única; 409 repetición; un evento",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "observado": "Aprobación única; 409 repetición; un evento",
+  "correlaciones": [
+    "e471f9e831de",
+    "8043b7c3293a",
+    "ace0c9d798c3",
+    "4871988ac3d5",
+    "03c86c0e3820",
+    "898cc6591d41",
+    "9c963db9a377",
+    "74fbad8ab303",
+    "b22e33bb2281",
+    "11aee43a96e1",
+    "7cf98cf55b84",
+    "5a344fd712ce",
+    "46cc953276d0",
+    "ee571c542fbb"
+  ],
+  "limitacion": "Preparación mediante API; acciones administrativas desde UI, controles negativos directos; datos ficticios retenidos; revisión humana pendiente.",
+  "pedido": "FV-2026-BB23B7CDBB63",
+  "restauracion": "Servicios reiniciados si procede; fixtures desactivados/cancelados cuando permitido; eventos y pagos ficticios conservados; P23 entregado consume solo producto de prueba."
+}

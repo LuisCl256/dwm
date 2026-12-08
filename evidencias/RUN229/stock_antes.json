@@ -1,0 +1,13 @@
+{
+  "status": 200,
+  "trace": "63f39605895c",
+  "body": {
+    "id": "ramo-aurora",
+    "activo": true,
+    "categoria": "ramos",
+    "nombre": "Ramo Aurora",
+    "precio": 18990,
+    "stock": 20
+  },
+  "hash_expuesto": false
+}

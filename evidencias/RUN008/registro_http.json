@@ -1,0 +1,14 @@
+{
+  "status": 201,
+  "url": "http://127.0.0.1:8000/auth/register",
+  "trace": "36b6d302c7f7",
+  "body": {
+    "id": "67095444-5f83-4306-8f0f-2ef5746f7969",
+    "email": "u3i2-d1cd9802c6fa4549@example.org",
+    "nombre": "Cliente A de prueba",
+    "telefono": null,
+    "role": "client",
+    "activo": true,
+    "direcciones": []
+  }
+}

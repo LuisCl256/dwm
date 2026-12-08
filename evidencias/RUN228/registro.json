@@ -1,0 +1,39 @@
+{
+  "RUN": "RUN228",
+  "prueba": "P26",
+  "criterio": "CA11",
+  "version": "U3-RC2",
+  "revision_prueba": "1.4",
+  "fecha_hora": "2026-12-08T11:38:21.681868-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "admin y cliente ficticio",
+  "esperado": "Rechazo persistente sin evento de aprobación",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "observado": "Rechazo persistente sin evento de aprobación",
+  "correlaciones": [
+    "b34e32a266a0",
+    "a55b4b9e51bf",
+    "7dc4461a3c95",
+    "9db5a0eb7a24",
+    "aa0fe96c28df",
+    "ef5e918729cd",
+    "49e564601d26",
+    "8d85e8e329b9",
+    "aed8b263d5a7",
+    "3dbf96827d77",
+    "346dd862861e",
+    "d2c618fc5ecb",
+    "8761be974e98",
+    "14a6ef83c51e"
+  ],
+  "limitacion": "Preparación mediante API; acciones administrativas desde UI, controles negativos directos; datos ficticios retenidos; revisión humana pendiente.",
+  "pedido": "FV-2026-1A4C04D55800",
+  "restauracion": "Servicios reiniciados si procede; fixtures desactivados/cancelados cuando permitido; eventos y pagos ficticios conservados; P23 entregado consume solo producto de prueba."
+}

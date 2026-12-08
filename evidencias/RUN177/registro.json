@@ -1,0 +1,35 @@
+{
+  "RUN": "RUN177",
+  "prueba": "P32",
+  "criterio": "CA13",
+  "version": "U3-RC1",
+  "revision_prueba": "1.4",
+  "fecha_hora": "2026-12-07T22:53:21.837672-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "cliente ficticio",
+  "esperado": "Sesión conservada desde Mi cuenta hasta confirmación y regreso; recarga y logout",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "observado": "Sesión conservada desde Mi cuenta hasta confirmación y regreso; recarga y logout",
+  "correlaciones": [
+    "daac225dbed7",
+    "38f0292da914",
+    "d7351e6ee720",
+    "3458b46a7dc0",
+    "c5c86eabc1e8",
+    "537625e67d2a",
+    "73add0ff45ea",
+    "ae61a6c24a3a",
+    "298914628fe1",
+    "e9ad0798021d"
+  ],
+  "limitacion": "Restauración lógica de stock; registros ficticios conservados. Revisión humana pendiente.",
+  "pedido": "FV-2026-742455B845C4",
+  "restauracion": "stock 20; pedidos cancelados y pagos ficticios conservados"
+}

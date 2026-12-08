@@ -1,0 +1,41 @@
+{
+  "RUN": "RUN104",
+  "prueba": "P20",
+  "criterio": "CA13",
+  "version": "U3-I4.1",
+  "revision_prueba": "1.2",
+  "fecha_hora": "2026-12-07T20:56:39.119405-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "admin y cliente ficticio",
+  "esperado": "Panel restringido; POST producto y PATCH pago 403, sin efectos",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "observado": "Panel restringido; POST producto y PATCH pago 403, sin efectos",
+  "correlaciones": [
+    "83fe5d7b717c",
+    "ecb1f8c376d9",
+    "53ce6764abde",
+    "22f92baf0511",
+    "3ef6d697f454",
+    "a29cfd202fc9",
+    "00cd1a2de783",
+    "59bbc6730786",
+    "d6aaf003efb7",
+    "b57e60a87b63",
+    "378457a3576c",
+    "8b194f1abf7a",
+    "cae81ffb9229",
+    "b7990b642b4b",
+    "aad6e070b440",
+    "7344c45f2080"
+  ],
+  "limitacion": "Preparación mediante API; acciones administrativas desde UI, controles negativos directos; datos ficticios retenidos; revisión humana pendiente.",
+  "pedido": "FV-2026-6E9E8F29D8A9",
+  "restauracion": "Servicios reiniciados si procede; fixtures desactivados/cancelados cuando permitido; eventos y pagos ficticios conservados; P23 entregado consume solo producto de prueba."
+}

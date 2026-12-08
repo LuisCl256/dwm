@@ -1,0 +1,307 @@
+{
+  "status": 200,
+  "trace": "043f0babd379",
+  "body": [
+    {
+      "id": "75472189-63f1-4d15-b224-7561d7cde16c",
+      "nombre": "Prueba",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "95047b81-95b0-4b3f-bc66-76f80af2b8f3",
+      "nombre": "Cliente A de prueba",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "67095444-5f83-4306-8f0f-2ef5746f7969",
+      "nombre": "Cliente A de prueba",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "11dfadf2-8363-4b7a-bbe4-553d34037bbb",
+      "nombre": "Cliente A Editado",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "0619cea1-6c27-4bb6-b806-2c1183fc8a41",
+      "nombre": "Cliente A de prueba",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "8e2abb69-bfff-46a4-85a4-285443378046",
+      "nombre": "Cliente A de prueba",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "5556838e-2244-4d23-8993-b5e79173bd3f",
+      "nombre": "Cliente A de prueba",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "946351f1-d388-4057-963f-29ac619a7893",
+      "nombre": "Cliente A de prueba",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "c31dae19-ef90-4682-8d64-e619d6012eac",
+      "nombre": "Cliente A Editado",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "ad7ec3df-3edb-426d-906c-8bd3fbea460e",
+      "nombre": "Cliente A de prueba",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "8239b316-0e32-45e0-a9e8-bcaf4a57b55e",
+      "nombre": "Cliente A de prueba",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "712b1a41-6425-4bee-9e28-517998497389",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "876ed135-0224-4673-a29d-1241f4c0b0e6",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "fa5d6918-ca82-485f-8688-0f9530ed4469",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "a14f5ccf-3aeb-4775-9ef6-932be605beab",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "bd6187df-6215-4d6a-9a1b-29f338baa308",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "e46c3f92-a141-49dd-adbd-7cc9321837c5",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "2cf1a057-8ae2-497e-9109-eee04255ddd4",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "e922160f-3367-40e4-bc24-9ac4e89882b9",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "75a7bddd-728c-495b-8854-f3fbaffab957",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "ba4a4b86-812b-4be8-92b3-873a888adf2e",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "28968187-271a-420a-983a-0326a7a59efb",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "2268d805-f4d1-478f-81b9-60d2d507ad71",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "5997d4ca-cc73-4cea-a0b8-8566785decfa",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "b4b39289-9582-41eb-af0c-bb37edf30ebe",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "49f89f9b-fccc-4cce-9181-662af73aa80e",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "f3a3ec4d-cf09-491d-810e-fd84941f019c",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "94774a7f-6aac-45c4-851d-3547b91801de",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "e7c63a82-80dd-4735-ba50-2e0fd6817a71",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "08a01153-00af-4f8f-80fb-6c6b1d5e4722",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "39c106ca-a691-4f42-8031-12c4a1806138",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "0ee55aff-ec21-477a-8e69-d0c2a2d8060f",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "4966d25f-4006-4929-9c02-e2d1e92fe8bc",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "14565bc8-cbd1-417b-98bf-7fdcc68ef545",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "e0779127-d30f-4349-bbee-67c82f249b9f",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "c720573c-edac-4e64-b1f7-a76d5820615a",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "996426fc-54b9-4526-932b-70460dab8e6b",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "bc4604ec-1fa3-4019-b4fd-f8012bdb1098",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "bbf88912-5f37-4895-8bb5-11345ed5baba",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "e9514f3e-7f5b-4e96-9630-839df74c36e5",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "f8681771-b6de-45a5-8bd4-c3ba5eec29ae",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "1ab63dbf-a48b-492f-9563-99cf15b1c4a0",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "421cb1e7-6a66-4d52-899e-cd9b125b37fd",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "aba38885-6748-4594-8a9e-dc08008f2362",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "b70875ec-b803-4769-b26c-b73478ad0e25",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "9b48e1e1-d080-4a63-8ebc-3d2d3c3f0b98",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "dd0ee58b-6b99-4fac-8b70-1ac9e50353d0",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "43d4a6ce-1b91-4235-8e90-1c3a827de4c1",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "3571deda-9b7c-4f22-8d9d-7f57d7f8fbbe",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    },
+    {
+      "id": "e0f68572-9250-4a24-821d-c6779a0830a1",
+      "nombre": "Cliente Ficticio",
+      "role": "client",
+      "activo": true
+    }
+  ],
+  "hash_expuesto": false
+}

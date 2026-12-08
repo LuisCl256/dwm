@@ -1,0 +1,3 @@
+Chromium 144.0.7559.96 ; DOM aislado; fetch simulado; no integración HTTP
+1440x900: OK — render, precio, stock, texto no ejecutable, filtros, error, recuperación, vacío, contrato inválido
+390x844: OK — render, precio, stock, texto no ejecutable, filtros, error, recuperación, vacío, contrato inválido

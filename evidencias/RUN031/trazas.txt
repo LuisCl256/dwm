@@ -1,0 +1,21 @@
+gateway-1    | INFO:     [VIDEO Gateway] trace=88e752f81dd3 recibió GET /api/inventory/products/ramo-aurora
+gateway-1    | INFO:     [VIDEO Gateway] trace=88e752f81dd3 enrutando GET a backend=inventory ruta=/products/ramo-aurora
+gateway-1    | INFO:     [VIDEO Gateway] trace=88e752f81dd3 backend=inventory respondió HTTP=200
+gateway-1    | INFO:     [VIDEO Gateway] trace=9e07ce90e319 enrutando POST /internal/register al backend Clients
+gateway-1    | INFO:     [VIDEO Gateway] trace=9e07ce90e319 respuesta backend Clients HTTP=201
+gateway-1    | INFO:     [VIDEO Gateway] trace=86fb7795746e enrutando POST /internal/login al backend Clients
+gateway-1    | INFO:     [VIDEO Gateway] trace=86fb7795746e respuesta backend Clients HTTP=200
+gateway-1    | INFO:     [VIDEO Gateway] trace=86fb7795746e credenciales confirmadas por Clients; JWT emitido rol=client
+gateway-1    | INFO:     [VIDEO Gateway] trace=f08e41770da5 recibió GET /api/orders/orders
+gateway-1    | INFO:     [VIDEO Gateway] trace=f08e41770da5 solicitando validación de JWT a AuthService
+gateway-1    | INFO:     [VIDEO Gateway] trace=f08e41770da5 AuthService aprobó JWT
+gateway-1    | INFO:     [VIDEO Gateway] trace=f08e41770da5 enrutando GET a backend=orders ruta=/orders
+gateway-1    | INFO:     [VIDEO Gateway] trace=f08e41770da5 backend=orders respondió HTTP=200
+gateway-1    | INFO:     [VIDEO Gateway] trace=f9bb4ef12180 recibió PATCH /api/orders/orders/FV-2026-3D5477E48F78
+gateway-1    | INFO:     [VIDEO Gateway] trace=f9bb4ef12180 solicitando validación de JWT a AuthService
+gateway-1    | INFO:     [VIDEO Gateway] trace=f9bb4ef12180 AuthService aprobó JWT
+gateway-1    | INFO:     [VIDEO Gateway] trace=f9bb4ef12180 enrutando PATCH a backend=orders ruta=/orders/FV-2026-3D5477E48F78
+gateway-1    | INFO:     [VIDEO Gateway] trace=f9bb4ef12180 backend=orders respondió HTTP=200
+gateway-1    | INFO:     [VIDEO Gateway] trace=bb9f227b2029 recibió GET /api/inventory/products/ramo-aurora
+gateway-1    | INFO:     [VIDEO Gateway] trace=bb9f227b2029 enrutando GET a backend=inventory ruta=/products/ramo-aurora
+gateway-1    | INFO:     [VIDEO Gateway] trace=bb9f227b2029 backend=inventory respondió HTTP=200

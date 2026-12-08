@@ -1,0 +1,41 @@
+{
+  "RUN": "RUN225",
+  "prueba": "P23",
+  "criterio": "CA09",
+  "version": "U3-RC2",
+  "revision_prueba": "1.4",
+  "fecha_hora": "2026-12-08T11:38:07.319315-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "admin y cliente ficticio",
+  "esperado": "Transiciones válidas persistentes, salto inválido 409",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "observado": "Transiciones válidas persistentes, salto inválido 409",
+  "correlaciones": [
+    "5bfeca9bfcac",
+    "0f4882ad008b",
+    "16d684993d02",
+    "da72c7ddf039",
+    "0d7359f6a52e",
+    "65f35ad09ac5",
+    "a28fc5868d54",
+    "8f3e80c6d624",
+    "d28891e6c8f9",
+    "9cd23bd880ad",
+    "8808cae3db66",
+    "31072f119176",
+    "c9ad268c69c0",
+    "d23f5c1a31e6",
+    "16ca86261310",
+    "cb2a1b121bfe"
+  ],
+  "limitacion": "Preparación mediante API; acciones administrativas desde UI, controles negativos directos; datos ficticios retenidos; revisión humana pendiente.",
+  "pedido": "FV-2026-F1D69B331BEB",
+  "restauracion": "Servicios reiniciados si procede; fixtures desactivados/cancelados cuando permitido; eventos y pagos ficticios conservados; P23 entregado consume solo producto de prueba."
+}

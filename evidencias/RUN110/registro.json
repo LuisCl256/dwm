@@ -1,0 +1,23 @@
+{
+  "RUN": "RUN110",
+  "prueba": "P29",
+  "criterio": "CA14",
+  "version": "U3-I5",
+  "revision_prueba": "1.0",
+  "fecha_hora": "2026-12-07T21:31:50.618935-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "operador/visitante",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "esperado": "Solo 8000/8080 localhost; 4 redes internas; rutas internas 404",
+  "correlaciones": [],
+  "limitacion": "Entorno local y datos ficticios; revisión humana pendiente",
+  "restauracion": "Sin cambios",
+  "observado": "Solo 8000/8080 localhost; 4 redes internas; rutas internas 404"
+}

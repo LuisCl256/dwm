@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "trace": "0ff37e4dcaaf",
+  "body": {
+    "id": "9ddeb652-de34-4699-8808-61538843bac6",
+    "nombre": "Administrador Flor y Vida",
+    "role": "admin",
+    "activo": true
+  },
+  "hash_expuesto": false
+}

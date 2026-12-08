@@ -1,0 +1,6 @@
+{
+  "perfil_rol": "client",
+  "sesion_conservada": true,
+  "logout_local": true,
+  "token_exportado": false
+}

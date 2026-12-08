@@ -1,0 +1,77 @@
+{
+  "status": 200,
+  "trace": "0967c5f7e6cc",
+  "body": [
+    {
+      "unidades": 128,
+      "importe_pedido_clp": 2430720,
+      "product_id": "ramo-aurora"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-01fe377ba0"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-0973e81bcf"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-0d480edd15"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-1336377145"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-26bdd3cd98"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-2d7838357b"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-3226e117d5"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-42d833bec1"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-618a763260"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-7662ce20d8"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-993db7246c"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-bea6afbf21"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-c153c97399"
+    }
+  ],
+  "hash_expuesto": false
+}

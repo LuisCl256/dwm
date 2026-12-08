@@ -1,0 +1,8 @@
+{
+  "status": 401,
+  "url": "http://127.0.0.1:8000/api/clients/clients/me",
+  "trace": "8dd6928a391e",
+  "body": {
+    "detail": "[mensaje de error omitido; consultar HTTP y captura]"
+  }
+}

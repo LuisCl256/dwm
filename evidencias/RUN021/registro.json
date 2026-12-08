@@ -1,0 +1,23 @@
+{
+  "RUN": "RUN021",
+  "prueba": "P02",
+  "criterio": "CA01",
+  "version": "U3-I2",
+  "fecha_hora": "2026-12-06T12:31:19.732641-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "emulacion": true,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "visitante",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "esperado": "Búsqueda sin resultados, limpiar 9 tarjetas, Ramos 3 coincidentes con API",
+  "correlaciones": [
+    "f3a649dd5b5f"
+  ],
+  "observado": "Búsqueda vacía: cero tarjetas y mensaje; limpiar: nueve; Ramos: tres, IDs coinciden con API",
+  "limitacion": "Control de viewport, no dispositivo físico; revisión de evidencias pendiente"
+}

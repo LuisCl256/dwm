@@ -1,0 +1,28 @@
+{
+  "RUN": "RUN164",
+  "prueba": "P28",
+  "criterio": "CA12",
+  "version": "U3-RC1",
+  "revision_prueba": "1.4",
+  "fecha_hora": "2026-12-07T22:45:11.980020-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "admin y cliente ficticio",
+  "esperado": "Analytics 502 visible y recuperación 200",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "observado": "Analytics 502 visible y recuperación 200",
+  "correlaciones": [
+    "e3414c8eda80",
+    "417e601bff41",
+    "01fdc6b77f59",
+    "80658d0ff901"
+  ],
+  "limitacion": "Preparación mediante API; acciones administrativas desde UI, controles negativos directos; datos ficticios retenidos; revisión humana pendiente.",
+  "restauracion": "Servicios reiniciados si procede; fixtures desactivados/cancelados cuando permitido; eventos y pagos ficticios conservados; P23 entregado consume solo producto de prueba."
+}

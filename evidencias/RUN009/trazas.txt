@@ -1,0 +1,57 @@
+auth-1     | INFO:     [VIDEO AuthService] trace=2a38e8e608d2 JWT validado con clave pública RSA; rol=client
+auth-1     | INFO:     [VIDEO AuthService] trace=bdee7da44c21 JWT validado con clave pública RSA; rol=client
+auth-1     | INFO:     [VIDEO AuthService] trace=9719f052440a JWT validado con clave pública RSA; rol=client
+auth-1     | INFO:     [VIDEO AuthService] trace=eb624871187e JWT validado con clave pública RSA; rol=client
+clients-1  | INFO:     [VIDEO Backend Clients] trace=0be5201d17f3 token interno validado; INSERT flor_clients.clients
+clients-1  | INFO:     [VIDEO Persistencia] trace=0be5201d17f3 MongoDB insert_one completado colección=clients
+clients-1  | INFO:     [VIDEO Backend Clients] trace=0b3a8ab24505 token interno validado; SELECT flor_clients.clients para login
+clients-1  | INFO:     [VIDEO Persistencia] trace=0b3a8ab24505 MongoDB find_one correcto; Argon2id verificado
+auth-1     | INFO:     [VIDEO AuthService] trace=58b6ec5e4d84 JWT validado con clave pública RSA; rol=client
+clients-1  | INFO:     [VIDEO Backend Clients] trace=2a38e8e608d2 JWT RSA validado en backend; rol=client
+clients-1  | INFO:     [VIDEO Persistencia] trace=2a38e8e608d2 MongoDB find_one flor_clients.clients por usuario autenticado
+clients-1  | INFO:     [VIDEO Persistencia] trace=2a38e8e608d2 MongoDB consulta de perfil correcta
+clients-1  | INFO:     [VIDEO Backend Clients] trace=bdee7da44c21 JWT RSA validado en backend; rol=client
+clients-1  | INFO:     [VIDEO Persistencia] trace=bdee7da44c21 MongoDB find_one flor_clients.clients por usuario autenticado
+clients-1  | INFO:     [VIDEO Persistencia] trace=bdee7da44c21 MongoDB consulta de perfil correcta
+clients-1  | INFO:     trace=9719f052440a perfil actualizado en MongoDB
+clients-1  | INFO:     [VIDEO Backend Clients] trace=65423607d485 token interno validado; SELECT flor_clients.clients para login
+clients-1  | INFO:     [VIDEO Persistencia] trace=65423607d485 MongoDB find_one correcto; Argon2id verificado
+clients-1  | INFO:     [VIDEO Backend Clients] trace=eb624871187e JWT RSA validado en backend; rol=client
+clients-1  | INFO:     [VIDEO Persistencia] trace=eb624871187e MongoDB find_one flor_clients.clients por usuario autenticado
+clients-1  | INFO:     [VIDEO Persistencia] trace=eb624871187e MongoDB consulta de perfil correcta
+clients-1  | INFO:     [VIDEO Backend Clients] trace=58b6ec5e4d84 JWT RSA validado en backend; rol=client
+clients-1  | INFO:     [VIDEO Persistencia] trace=58b6ec5e4d84 MongoDB find_one flor_clients.clients por usuario autenticado
+clients-1  | INFO:     [VIDEO Persistencia] trace=58b6ec5e4d84 MongoDB consulta de perfil correcta
+gateway-1  | INFO:     [VIDEO Gateway] trace=0be5201d17f3 enrutando POST /internal/register al backend Clients
+gateway-1  | INFO:     [VIDEO Gateway] trace=0be5201d17f3 respuesta backend Clients HTTP=201
+gateway-1  | INFO:     [VIDEO Gateway] trace=0b3a8ab24505 enrutando POST /internal/login al backend Clients
+gateway-1  | INFO:     [VIDEO Gateway] trace=0b3a8ab24505 respuesta backend Clients HTTP=200
+gateway-1  | INFO:     [VIDEO Gateway] trace=0b3a8ab24505 credenciales confirmadas por Clients; JWT emitido rol=client
+gateway-1  | INFO:     [VIDEO Gateway] trace=2a38e8e608d2 recibió GET /api/clients/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=2a38e8e608d2 solicitando validación de JWT a AuthService
+gateway-1  | INFO:     [VIDEO Gateway] trace=2a38e8e608d2 AuthService aprobó JWT
+gateway-1  | INFO:     [VIDEO Gateway] trace=2a38e8e608d2 enrutando GET a backend=clients ruta=/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=2a38e8e608d2 backend=clients respondió HTTP=200
+gateway-1  | INFO:     [VIDEO Gateway] trace=bdee7da44c21 recibió GET /api/clients/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=bdee7da44c21 solicitando validación de JWT a AuthService
+gateway-1  | INFO:     [VIDEO Gateway] trace=bdee7da44c21 AuthService aprobó JWT
+gateway-1  | INFO:     [VIDEO Gateway] trace=bdee7da44c21 enrutando GET a backend=clients ruta=/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=bdee7da44c21 backend=clients respondió HTTP=200
+gateway-1  | INFO:     [VIDEO Gateway] trace=9719f052440a recibió PATCH /api/clients/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=9719f052440a solicitando validación de JWT a AuthService
+gateway-1  | INFO:     [VIDEO Gateway] trace=9719f052440a AuthService aprobó JWT
+gateway-1  | INFO:     [VIDEO Gateway] trace=9719f052440a enrutando PATCH a backend=clients ruta=/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=9719f052440a backend=clients respondió HTTP=200
+gateway-1  | INFO:     [VIDEO Gateway] trace=65423607d485 enrutando POST /internal/login al backend Clients
+gateway-1  | INFO:     [VIDEO Gateway] trace=65423607d485 respuesta backend Clients HTTP=200
+gateway-1  | INFO:     [VIDEO Gateway] trace=65423607d485 credenciales confirmadas por Clients; JWT emitido rol=client
+gateway-1  | INFO:     [VIDEO Gateway] trace=eb624871187e recibió GET /api/clients/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=eb624871187e solicitando validación de JWT a AuthService
+gateway-1  | INFO:     [VIDEO Gateway] trace=eb624871187e AuthService aprobó JWT
+gateway-1  | INFO:     [VIDEO Gateway] trace=eb624871187e enrutando GET a backend=clients ruta=/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=eb624871187e backend=clients respondió HTTP=200
+gateway-1  | INFO:     [VIDEO Gateway] trace=58b6ec5e4d84 recibió GET /api/clients/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=58b6ec5e4d84 solicitando validación de JWT a AuthService
+gateway-1  | INFO:     [VIDEO Gateway] trace=58b6ec5e4d84 AuthService aprobó JWT
+gateway-1  | INFO:     [VIDEO Gateway] trace=58b6ec5e4d84 enrutando GET a backend=clients ruta=/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=58b6ec5e4d84 backend=clients respondió HTTP=200

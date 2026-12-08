@@ -1,0 +1,27 @@
+{
+  "status": 200,
+  "trace": "00d71d0f5fbf",
+  "body": {
+    "data": {
+      "orderOverview": {
+        "order": {
+          "numeroPedido": "FV-2026-14F3AFE3F75D",
+          "estado": "recibido",
+          "total": 37980,
+          "items": [
+            {
+              "quantity": 2,
+              "subtotal": 37980
+            }
+          ]
+        },
+        "payment": {
+          "id": "04eb68b1-dbbc-4a91-a9b3-404b80982706",
+          "estado": "pendiente",
+          "monto": 37980,
+          "moneda": "CLP"
+        }
+      }
+    }
+  }
+}

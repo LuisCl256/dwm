@@ -1,0 +1,8 @@
+.git
+secrets
+frontend
+legacy
+docs
+scripts
+mongo-init
+**/__pycache__

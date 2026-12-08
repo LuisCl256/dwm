@@ -1,0 +1,356 @@
+{
+  "version": "U3-B0",
+  "sources": [
+    {
+      "archive": "Flor_y_Vida_Entrega_2(1).zip",
+      "sha256": "e1cec0c22ea6594f8b63cfc6010508970f84893f04ae7284de5354a9cec9de0f",
+      "files": [
+        {
+          "path": ".dockerignore",
+          "action": "new"
+        },
+        {
+          "path": ".gitignore",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/admin_cli.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/analytics.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/catalog.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/clients.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/common.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/events.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/gateway.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/graphql_gateway.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/inventory.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/messaging/consumidor.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/messaging/productor.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/messaging/__init__.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/orders.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/payments.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/__init__.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/Dockerfile",
+          "action": "new"
+        },
+        {
+          "path": "backend/requirements.txt",
+          "action": "new"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "action": "new"
+        },
+        {
+          "path": "compose.yaml",
+          "action": "new"
+        },
+        {
+          "path": "docs/arquitectura.md",
+          "action": "new"
+        },
+        {
+          "path": "docs/checklist_rubrica.md",
+          "action": "new"
+        },
+        {
+          "path": "docs/decisiones_arquitectonicas.md",
+          "action": "new"
+        },
+        {
+          "path": "docs/graphql_eventos_analitica.md",
+          "action": "new"
+        },
+        {
+          "path": "docs/guion_demostracion.md",
+          "action": "new"
+        },
+        {
+          "path": "docs/rutas_y_permisos.md",
+          "action": "new"
+        },
+        {
+          "path": "docs/seguridad_y_secretos.md",
+          "action": "new"
+        },
+        {
+          "path": "frontend/catalogo.html",
+          "action": "new"
+        },
+        {
+          "path": "frontend/confirmacion.html",
+          "action": "new"
+        },
+        {
+          "path": "frontend/css/style.css",
+          "action": "new"
+        },
+        {
+          "path": "frontend/img/hero-arreglo.jpg",
+          "action": "new"
+        },
+        {
+          "path": "frontend/img/orquidea.jpg",
+          "action": "new"
+        },
+        {
+          "path": "frontend/img/ramo-aurora.jpg",
+          "action": "new"
+        },
+        {
+          "path": "frontend/img/ramo-silvestre.jpeg",
+          "action": "new"
+        },
+        {
+          "path": "frontend/img/ramo-vida-nueva.jpg",
+          "action": "new"
+        },
+        {
+          "path": "frontend/img/suculenta.jpg",
+          "action": "new"
+        },
+        {
+          "path": "frontend/index.html",
+          "action": "new"
+        },
+        {
+          "path": "frontend/js/catalogo.js",
+          "action": "new"
+        },
+        {
+          "path": "frontend/js/confirmacion.js",
+          "action": "new"
+        },
+        {
+          "path": "frontend/js/main.js",
+          "action": "new"
+        },
+        {
+          "path": "frontend/js/pedido.js",
+          "action": "new"
+        },
+        {
+          "path": "frontend/pedido.html",
+          "action": "new"
+        },
+        {
+          "path": "mongo-init/create-users.sh",
+          "action": "new"
+        },
+        {
+          "path": "mongo-init/ensure-analytics-user.sh",
+          "action": "new"
+        },
+        {
+          "path": "rabbitmq/Dockerfile",
+          "action": "new"
+        },
+        {
+          "path": "rabbitmq/start.sh",
+          "action": "new"
+        },
+        {
+          "path": "README.md",
+          "action": "new"
+        },
+        {
+          "path": "scripts/init_secrets.py",
+          "action": "new"
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "action": "new"
+        },
+        {
+          "path": "scripts/smoke_test.py",
+          "action": "new"
+        },
+        {
+          "path": "scripts/smoke_test_stage2.py",
+          "action": "new"
+        },
+        {
+          "path": "tests/test_event_contracts.py",
+          "action": "new"
+        }
+      ]
+    },
+    {
+      "archive": "Flor_y_Vida_Parche_Video_Modulo_Clientes.zip",
+      "sha256": "23d34b9c8ee9218374a80809344b146e4dbc6a1f39f9df86d0644b7d04635622",
+      "files": [
+        {
+          "path": "backend/app/auth_service.py",
+          "action": "new"
+        },
+        {
+          "path": "backend/app/clients.py",
+          "action": "replaced"
+        },
+        {
+          "path": "backend/app/common.py",
+          "action": "replaced"
+        },
+        {
+          "path": "backend/app/gateway.py",
+          "action": "replaced"
+        },
+        {
+          "path": "compose.yaml",
+          "action": "replaced"
+        },
+        {
+          "path": "docs/guia_video_modulo_clientes.md",
+          "action": "new"
+        },
+        {
+          "path": "frontend/Dockerfile",
+          "action": "new"
+        },
+        {
+          "path": "frontend/catalogo.html",
+          "action": "replaced"
+        },
+        {
+          "path": "frontend/confirmacion.html",
+          "action": "replaced"
+        },
+        {
+          "path": "frontend/css/mi-cuenta.css",
+          "action": "new"
+        },
+        {
+          "path": "frontend/index.html",
+          "action": "replaced"
+        },
+        {
+          "path": "frontend/js/mi-cuenta.js",
+          "action": "new"
+        },
+        {
+          "path": "frontend/mi-cuenta.html",
+          "action": "new"
+        },
+        {
+          "path": "frontend/pedido.html",
+          "action": "replaced"
+        }
+      ]
+    },
+    {
+      "archive": "Parche_Correccion_Mi_Cuenta.zip",
+      "sha256": "2f21c28cb8d1448fa46384881687203390e6af193c608f3d5ace44a64678189f",
+      "files": [
+        {
+          "path": "frontend/js/mi-cuenta.js",
+          "action": "replaced"
+        }
+      ]
+    }
+  ],
+  "source_file_hashes": {
+    ".dockerignore": "39d5d967cfae98a5a918b53dce67cf1ebe05c11bdd006977c8fc2e8eecf7eaf6",
+    ".gitignore": "b911734776d1d9dbc2f002ffc53e03f2a1711928358076a60b9fb1c93c86041b",
+    "CHANGELOG.md": "5a3a011a26c2b04417b6943d6fd99784cb763469ba26bd0666d68071880857bc",
+    "README.md": "68521e33da56b344ef5b9118cb232cd8ed91b8044f7488841b0c66ab53c03ddf",
+    "backend/Dockerfile": "8a07ff8e268e04b533464ef4536af804d11ded5b1dbbb71463e933270014f89c",
+    "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/admin_cli.py": "8519afdf1c63167a88e7e779555be2be537a5a978a3cbba44988d5a32b96b1cc",
+    "backend/app/analytics.py": "a5b5f213bce3d2099300b33f1651283a017de04075c96610d38279a81179909c",
+    "backend/app/auth_service.py": "f2b935b66a6c50c0d4d377d928349a28401f9d2626d582d11537fa22afbeb451",
+    "backend/app/catalog.py": "c6c76589937c1c333bdc220de41150bdd32efff848d000cd0d016e2f185624c1",
+    "backend/app/clients.py": "e5078c7228dd5ba85b11375a06ff90646c09bcb04f024a3acdfd3be59db4f7a8",
+    "backend/app/common.py": "e139aecd9eeb962b10200d501ff8229c4e575a05085e9d7e68b58bbc3352ef33",
+    "backend/app/events.py": "9e13928d52bb57b10fc037032504d28ce5dfebbc9aaac99f37113357237db00a",
+    "backend/app/gateway.py": "5e9fe386182870cac3bcb2da00f9068f8b64ac1fa74fcc8b1393227f64ba253e",
+    "backend/app/graphql_gateway.py": "47838ebb3ab887198ca4dca41f12c21792e1f8cb367001b273f420ae40f24cad",
+    "backend/app/inventory.py": "19d682f5ebf6d08f23a38e57ee107c23ea80775dcae6cbc87976c8bf53cdb709",
+    "backend/app/messaging/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/messaging/consumidor.py": "8acdcf985b698500a73710cef111c21173f0f5da1c1ead75162a814208da8651",
+    "backend/app/messaging/productor.py": "ded5a507bf768d9246bd946316569efc429b61aa75613005dc4226c6645818a8",
+    "backend/app/orders.py": "0eed453eed325f1259cc477106a5c55190ef377af1a44a01a9141dc574278f19",
+    "backend/app/payments.py": "8af5d8879e17f67ebd4733242c9e5860ec8c438c47b8edbd49203c3efb35bf56",
+    "backend/requirements.txt": "164dc38c1161da45827a927dfadbf15975240aea47e978b37d5c3c3d6e54a5ff",
+    "compose.yaml": "95d7afa8dea67964c39beae9a29e7cdf0d55622ceb1327340e3139a9e525d90e",
+    "docs/arquitectura.md": "cb50fb8ce3487a8d40d26bfb511ac2914da0bb21736f08be9b4cc95037dbc00d",
+    "docs/checklist_rubrica.md": "caf6ffac9af2570c8dc35ecbd682dcd354df7ff2e69af97b1bc6e8d674316961",
+    "docs/decisiones_arquitectonicas.md": "fd65d1dcc41c2b7650e768e24a1ce6d244a075141933ff28a8b9741742e47c2f",
+    "docs/graphql_eventos_analitica.md": "b5a33dcc3ca44275d82f98b6dad6cbc69a81fb79560cd2354ee649e73104b833",
+    "docs/guia_video_modulo_clientes.md": "d6e634bd7c8656e84cff25283a18945006050ebeecf5b845924f98d84300e3bc",
+    "docs/guion_demostracion.md": "a5b7080d5ed34f013a0b6a16b8b56565c3face9d9061b928a45ab846ec84e5e3",
+    "docs/rutas_y_permisos.md": "cef1201aef0f7866f19c10c67ef20439d7a9c420bea0f8b2f07a790ab5dd50c1",
+    "docs/seguridad_y_secretos.md": "1492ea293e1a7dcfd3431dd9727df9ffb2b26df936cc7abea124d2abeef4330c",
+    "frontend/Dockerfile": "a707bdd129bd70cb9dfa500d8e4053c956e93df813c1af26394ef169b78633db",
+    "frontend/catalogo.html": "56085cb4bee0c106868db653f8497ba4beff2fb22e28cccedf75d8c9b1660deb",
+    "frontend/confirmacion.html": "94a37609eaa2512fed9916505f96066053037442e1e095756d754c0f6b973989",
+    "frontend/css/mi-cuenta.css": "82f1ba7566604b02c94fc9e9fb1a1ff62ad700f385c899d2773ac2b0da936912",
+    "frontend/css/style.css": "607301d0860135bb7ad7d9516c89909f845eef724a17f1ddd4ea96e9ec959daa",
+    "frontend/img/hero-arreglo.jpg": "8a0666e00808651a0c507d5900a23033c38dbf1728dae1b3a43366876390f98d",
+    "frontend/img/orquidea.jpg": "83974b84feee790c3dfdefec60739c502a425f6ec881ae0ea718e83461106537",
+    "frontend/img/ramo-aurora.jpg": "8a0666e00808651a0c507d5900a23033c38dbf1728dae1b3a43366876390f98d",
+    "frontend/img/ramo-silvestre.jpeg": "9e54fa241cc5d772dfb865b24e731ccdc00389f7a0f804e22e3e21d64b063f68",
+    "frontend/img/ramo-vida-nueva.jpg": "c7e974db723a39d98070d70c7b7b9db32228e4b4f3a555b3e052d3a0c5968f72",
+    "frontend/img/suculenta.jpg": "54e0cc93444a0a3c29fee5165be6dd43b7bb7f6c0a6c4016f88fcc7382ab6ec1",
+    "frontend/index.html": "b67df972f2661e1a9436c2d169172a2ef54176ed87395d5a55635fddcbb578fb",
+    "frontend/js/catalogo.js": "2ba434698f8d19bebc530b17049471b18e02cfd192bdce6c9f44db11557b3595",
+    "frontend/js/confirmacion.js": "6fc5316f55950fef0ef4a7f11e2d9dc6fa86441087fa8d62389b7d145d03a5a8",
+    "frontend/js/main.js": "afec0ccd3b9637e0102ed55cb278ab746b4b11c93e3f4fe598e2347497e7987c",
+    "frontend/js/mi-cuenta.js": "e15515e0bc733c651a526551d90f7d44c387beca364f03bb27575084d19d726e",
+    "frontend/js/pedido.js": "549b834a1ff1bb2c0d5756b2385fc8c4308cc901ad3352fc336aafec95abc3d5",
+    "frontend/mi-cuenta.html": "8a80486345ecb494f5cf6ba50c180b63539b4c6ddcb29d132c2882f5359aeacb",
+    "frontend/pedido.html": "77b05c7c47c5da4e00334c049146f5c3415799d14aaafc45f8082210c177af98",
+    "mongo-init/create-users.sh": "977dece8dd057dafc856b51066e53cfe2639e50867011e4d4044302bcf17c6b6",
+    "mongo-init/ensure-analytics-user.sh": "8b23fc9a82a4613792644f9f615297ac3b8498f3855dcfc19bf5f3dd39c75bcd",
+    "rabbitmq/Dockerfile": "042065c4e032ae58d289f9e68cbb46fcbea1d659afded73fd45bedc86e2be4f0",
+    "rabbitmq/start.sh": "634470be4a4c354bf9c4f35d8f72380e0104918c19c119788f26866c1ad2edb6",
+    "scripts/init_secrets.py": "c6483f3a853c16f0b67b68a84e4fa2abf9569f1caab9c5897221b89f71d33f48",
+    "scripts/requirements.txt": "9acec702bfaf66f1a3a28f873a6123d3bb796f9a8fc7cced7be7f81647070517",
+    "scripts/smoke_test.py": "58a9df119bcbbc5f47e0d736a2956f5f61eb806dcbb9da6022ee349e5f6c1657",
+    "scripts/smoke_test_stage2.py": "73f4b389ff02ca1f305602d4e91ce7365c176b57bad7cd9f94f99f1768987840",
+    "tests/test_event_contracts.py": "a6b70780fd075fd8378c778d89be810d5fcf33b60310eb31a98b23134289bf6c"
+  }
+}

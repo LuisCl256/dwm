@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ramo-aurora",
+    "activo": true,
+    "categoria": "ramos",
+    "color": "#E7B49A",
+    "creado_en": "2026-12-04T19:39:20.192000",
+    "descripcion": "Rosas y ranúnculos en tonos coral, atados con lino natural.",
+    "imagen": "img/ramo-aurora.jpg",
+    "nombre": "Ramo Aurora",
+    "precio": 18990,
+    "stock": 20
+  },
+  {
+    "id": "ramo-silvestre",
+    "activo": true,
+    "categoria": "ramos",
+    "color": "#C9B98C",
+    "creado_en": "2026-12-04T19:39:20.195000",
+    "descripcion": "Flores de campo mixtas, estilo libre y espontáneo.",
+    "imagen": "img/ramo-silvestre.jpeg",
+    "nombre": "Ramo Silvestre",
+    "precio": 15990,
+    "stock": 20
+  },
+  {
+    "id": "ramo-vida-nueva",
+    "activo": true,
+    "categoria": "ramos",
+    "color": "#D9C7A8",
+    "creado_en": "2026-12-04T19:39:20.197000",
+    "descripcion": "Ideal para nacimientos y nuevos comienzos.",
+    "imagen": "img/ramo-vida-nueva.jpg",
+    "nombre": "Ramo Vida Nueva",
+    "precio": 21990,
+    "stock": 20
+  }
+]

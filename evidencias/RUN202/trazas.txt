@@ -1,0 +1,40 @@
+orders-1     | INFO:     trace=476a397a9593 orders persisted pedido=FV-2026-67D297FBC824 total=37980
+gateway-1    | INFO:     [VIDEO Gateway] trace=65793c67d861 recibió GET /api/inventory/products/ramo-aurora
+gateway-1    | INFO:     [VIDEO Gateway] trace=65793c67d861 enrutando GET a backend=inventory ruta=/products/ramo-aurora
+gateway-1    | INFO:     [VIDEO Gateway] trace=65793c67d861 backend=inventory respondió HTTP=200
+gateway-1    | INFO:     [VIDEO Gateway] trace=9d213f94eb5a enrutando POST /internal/register al backend Clients
+gateway-1    | INFO:     [VIDEO Gateway] trace=9d213f94eb5a respuesta backend Clients HTTP=201
+gateway-1    | INFO:     [VIDEO Gateway] trace=558e7820896b enrutando POST /internal/login al backend Clients
+gateway-1    | INFO:     [VIDEO Gateway] trace=558e7820896b respuesta backend Clients HTTP=200
+gateway-1    | INFO:     [VIDEO Gateway] trace=558e7820896b credenciales confirmadas por Clients; JWT emitido rol=client
+gateway-1    | INFO:     [VIDEO Gateway] trace=476a397a9593 recibió POST /api/orders/orders
+gateway-1    | INFO:     [VIDEO Gateway] trace=476a397a9593 solicitando validación de JWT a AuthService
+gateway-1    | INFO:     [VIDEO Gateway] trace=476a397a9593 AuthService aprobó JWT
+gateway-1    | INFO:     [VIDEO Gateway] trace=476a397a9593 enrutando POST a backend=orders ruta=/orders
+gateway-1    | INFO:     [VIDEO Gateway] trace=476a397a9593 backend=orders respondió HTTP=201
+gateway-1    | INFO:     [VIDEO Gateway] trace=4c04eb3b9ec8 recibió GET /api/inventory/products/ramo-aurora
+gateway-1    | INFO:     [VIDEO Gateway] trace=4c04eb3b9ec8 enrutando GET a backend=inventory ruta=/products/ramo-aurora
+gateway-1    | INFO:     [VIDEO Gateway] trace=4c04eb3b9ec8 backend=inventory respondió HTTP=200
+gateway-1    | INFO:     [VIDEO Gateway] trace=cc0ba3faade9 recibió GET /api/orders/orders/FV-2026-67D297FBC824
+gateway-1    | INFO:     [VIDEO Gateway] trace=cc0ba3faade9 solicitando validación de JWT a AuthService
+gateway-1    | INFO:     [VIDEO Gateway] trace=cc0ba3faade9 AuthService aprobó JWT
+gateway-1    | INFO:     [VIDEO Gateway] trace=cc0ba3faade9 enrutando GET a backend=orders ruta=/orders/FV-2026-67D297FBC824
+gateway-1    | INFO:     [VIDEO Gateway] trace=cc0ba3faade9 backend=orders respondió HTTP=200
+gateway-1    | INFO:     [VIDEO Gateway] trace=30a1a0fe21f1 recibió GET /api/orders/orders
+gateway-1    | INFO:     [VIDEO Gateway] trace=30a1a0fe21f1 solicitando validación de JWT a AuthService
+gateway-1    | INFO:     [VIDEO Gateway] trace=30a1a0fe21f1 AuthService aprobó JWT
+gateway-1    | INFO:     [VIDEO Gateway] trace=30a1a0fe21f1 enrutando GET a backend=orders ruta=/orders
+gateway-1    | INFO:     [VIDEO Gateway] trace=30a1a0fe21f1 backend=orders respondió HTTP=200
+gateway-1    | INFO:     [VIDEO Gateway] trace=d2997002d2c4 recibió PATCH /api/orders/orders/FV-2026-67D297FBC824
+gateway-1    | INFO:     [VIDEO Gateway] trace=d2997002d2c4 solicitando validación de JWT a AuthService
+gateway-1    | INFO:     [VIDEO Gateway] trace=d2997002d2c4 AuthService aprobó JWT
+gateway-1    | INFO:     [VIDEO Gateway] trace=d2997002d2c4 enrutando PATCH a backend=orders ruta=/orders/FV-2026-67D297FBC824
+gateway-1    | INFO:     [VIDEO Gateway] trace=d2997002d2c4 backend=orders respondió HTTP=200
+gateway-1    | INFO:     [VIDEO Gateway] trace=bbd7518f8634 recibió GET /api/inventory/products/ramo-aurora
+gateway-1    | INFO:     [VIDEO Gateway] trace=bbd7518f8634 enrutando GET a backend=inventory ruta=/products/ramo-aurora
+gateway-1    | INFO:     [VIDEO Gateway] trace=bbd7518f8634 backend=inventory respondió HTTP=200
+auth-1       | INFO:     [VIDEO AuthService] trace=476a397a9593 JWT validado con clave pública RSA; rol=client
+auth-1       | INFO:     [VIDEO AuthService] trace=cc0ba3faade9 JWT validado con clave pública RSA; rol=client
+auth-1       | INFO:     [VIDEO AuthService] trace=30a1a0fe21f1 JWT validado con clave pública RSA; rol=client
+auth-1       | INFO:     [VIDEO AuthService] trace=d2997002d2c4 JWT validado con clave pública RSA; rol=client
+inventory-1  | INFO:     trace=476a397a9593 inventory reserved pedido=FV-2026-67D297FBC824

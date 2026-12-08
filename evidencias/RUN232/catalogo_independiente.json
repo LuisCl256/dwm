@@ -1,0 +1,79 @@
+{
+  "status": 200,
+  "trace": "c41715a404ef",
+  "body": [
+    {
+      "id": "ramo-aurora",
+      "activo": true,
+      "categoria": "ramos",
+      "nombre": "Ramo Aurora",
+      "precio": 18990,
+      "stock": 20
+    },
+    {
+      "id": "ramo-silvestre",
+      "activo": true,
+      "categoria": "ramos",
+      "nombre": "Ramo Silvestre",
+      "precio": 15990,
+      "stock": 20
+    },
+    {
+      "id": "ramo-vida-nueva",
+      "activo": true,
+      "categoria": "ramos",
+      "nombre": "Ramo Vida Nueva",
+      "precio": 21990,
+      "stock": 20
+    },
+    {
+      "id": "caja-terracota",
+      "activo": true,
+      "categoria": "cajas",
+      "nombre": "Caja Terracota",
+      "precio": 24990,
+      "stock": 20
+    },
+    {
+      "id": "caja-atardecer",
+      "activo": true,
+      "categoria": "cajas",
+      "nombre": "Caja Atardecer",
+      "precio": 27990,
+      "stock": 20
+    },
+    {
+      "id": "centro-boda-clasica",
+      "activo": true,
+      "categoria": "bodas",
+      "nombre": "Centro de Mesa Boda Clásica",
+      "precio": 45990,
+      "stock": 20
+    },
+    {
+      "id": "arco-ceremonia",
+      "activo": true,
+      "categoria": "bodas",
+      "nombre": "Arco Floral Ceremonia",
+      "precio": 189990,
+      "stock": 20
+    },
+    {
+      "id": "suculenta-maceta",
+      "activo": true,
+      "categoria": "plantas",
+      "nombre": "Suculenta en Maceta",
+      "precio": 9990,
+      "stock": 20
+    },
+    {
+      "id": "orquidea-phalaenopsis",
+      "activo": true,
+      "categoria": "plantas",
+      "nombre": "Orquídea Phalaenopsis",
+      "precio": 32990,
+      "stock": 20
+    }
+  ],
+  "hash_expuesto": false
+}

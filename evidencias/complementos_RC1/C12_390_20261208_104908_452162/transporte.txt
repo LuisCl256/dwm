@@ -1,0 +1,6 @@
+Ventana desde 2026-12-08T13:49:08.499867+00:00; mensajes agregados sin event_id.
+analytics_consumer-1 | Consumidor conectado a /queue/flor_orders_events
+analytics_consumer-1 | Evento almacenado
+analytics_consumer-1 | Evento almacenado
+order_producer-1 | Eventos confirmados: 1
+payment_producer-1 | Eventos confirmados: 1

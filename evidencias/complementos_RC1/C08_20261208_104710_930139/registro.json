@@ -1,0 +1,11 @@
+{
+  "ID": "C08_20261208_104710_930139",
+  "version": "U3-RC1",
+  "criterio": "CA08",
+  "prueba_complementaria": "C08",
+  "ejecutor": "Luis",
+  "fecha_hora": "2026-12-08T10:47:10.930311-03:00",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "observado": "Dos documentos originales conservados con activo=false, precio y stock coincidentes",
+  "limitacion": "Consulta privada de solo lectura sobre dos fixtures históricos."
+}

@@ -1,0 +1,107 @@
+{
+  "status": 200,
+  "trace": "c8e518d1d446",
+  "body": [
+    {
+      "unidades": 192,
+      "importe_pedido_clp": 3646080,
+      "product_id": "ramo-aurora"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-01fe377ba0"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-0973e81bcf"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-09fad84c77"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-0d480edd15"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-1336377145"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-24158b2fad"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-26bdd3cd98"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-2d7838357b"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-3226e117d5"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-42d833bec1"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-4410ec41ec"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-4b8e091222"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-52d5bbbdda"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-53fed980b8"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-618a763260"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-71de1cbeef"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-7662ce20d8"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-7d3755b997"
+    },
+    {
+      "unidades": 1,
+      "importe_pedido_clp": 1000,
+      "product_id": "ramo-prueba-u3-839ae53dc8"
+    }
+  ],
+  "hash_expuesto": false
+}

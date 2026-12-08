@@ -1,0 +1,47 @@
+gateway-1             | INFO:     [VIDEO Gateway] trace=e425feb68ccc enrutando POST /internal/login al backend Clients
+gateway-1             | INFO:     [VIDEO Gateway] trace=e425feb68ccc respuesta backend Clients HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=e425feb68ccc credenciales confirmadas por Clients; JWT emitido rol=admin
+gateway-1             | INFO:     [VIDEO Gateway] trace=c139ad637538 recibió GET /api/clients/clients/me
+gateway-1             | INFO:     [VIDEO Gateway] trace=c139ad637538 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=c139ad637538 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=c139ad637538 enrutando GET a backend=clients ruta=/clients/me
+gateway-1             | INFO:     [VIDEO Gateway] trace=c139ad637538 backend=clients respondió HTTP=200
+clients-1             | INFO:     [VIDEO Backend Clients] trace=e425feb68ccc token interno validado; SELECT flor_clients.clients para login
+clients-1             | INFO:     [VIDEO Persistencia] trace=e425feb68ccc MongoDB find_one correcto; Argon2id verificado
+clients-1             | INFO:     [VIDEO Backend Clients] trace=c139ad637538 JWT RSA validado en backend; rol=admin
+gateway-1             | INFO:     [VIDEO Gateway] trace=9e9b76d766b6 enrutando POST /internal/register al backend Clients
+gateway-1             | INFO:     [VIDEO Gateway] trace=9e9b76d766b6 respuesta backend Clients HTTP=201
+gateway-1             | INFO:     [VIDEO Gateway] trace=5510ec16da67 enrutando POST /internal/login al backend Clients
+gateway-1             | INFO:     [VIDEO Gateway] trace=5510ec16da67 respuesta backend Clients HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=5510ec16da67 credenciales confirmadas por Clients; JWT emitido rol=client
+clients-1             | INFO:     [VIDEO Persistencia] trace=c139ad637538 MongoDB find_one flor_clients.clients por usuario autenticado
+clients-1             | INFO:     [VIDEO Persistencia] trace=c139ad637538 MongoDB consulta de perfil correcta
+gateway-1             | INFO:     [VIDEO Gateway] trace=043f0babd379 recibió GET /api/clients/clients
+gateway-1             | INFO:     [VIDEO Gateway] trace=043f0babd379 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=043f0babd379 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=043f0babd379 enrutando GET a backend=clients ruta=/clients
+gateway-1             | INFO:     [VIDEO Gateway] trace=043f0babd379 backend=clients respondió HTTP=200
+clients-1             | INFO:     [VIDEO Backend Clients] trace=9e9b76d766b6 token interno validado; INSERT flor_clients.clients
+gateway-1             | INFO:     [VIDEO Gateway] trace=2f49682f90e6 recibió GET /api/clients/clients/7d76de76-8a49-495f-b1a3-5e1be1aae6d7
+gateway-1             | INFO:     [VIDEO Gateway] trace=2f49682f90e6 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=2f49682f90e6 AuthService aprobó JWT
+clients-1             | INFO:     [VIDEO Persistencia] trace=9e9b76d766b6 MongoDB insert_one completado colección=clients
+clients-1             | INFO:     [VIDEO Backend Clients] trace=5510ec16da67 token interno validado; SELECT flor_clients.clients para login
+gateway-1             | INFO:     [VIDEO Gateway] trace=2f49682f90e6 enrutando GET a backend=clients ruta=/clients/7d76de76-8a49-495f-b1a3-5e1be1aae6d7
+gateway-1             | INFO:     [VIDEO Gateway] trace=2f49682f90e6 backend=clients respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=f7f963d3d48e recibió DELETE /api/clients/clients/7d76de76-8a49-495f-b1a3-5e1be1aae6d7
+gateway-1             | INFO:     [VIDEO Gateway] trace=f7f963d3d48e solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=f7f963d3d48e AuthService aprobó JWT
+clients-1             | INFO:     [VIDEO Persistencia] trace=5510ec16da67 MongoDB find_one correcto; Argon2id verificado
+gateway-1             | INFO:     [VIDEO Gateway] trace=f7f963d3d48e enrutando DELETE a backend=clients ruta=/clients/7d76de76-8a49-495f-b1a3-5e1be1aae6d7
+gateway-1             | INFO:     [VIDEO Gateway] trace=f7f963d3d48e backend=clients respondió HTTP=200
+clients-1             | INFO:     [VIDEO Backend Clients] trace=ec0afef124d7 token interno validado; SELECT flor_clients.clients para login
+gateway-1             | INFO:     [VIDEO Gateway] trace=b92144f70172 recibió GET /api/clients/clients/7d76de76-8a49-495f-b1a3-5e1be1aae6d7
+gateway-1             | INFO:     [VIDEO Gateway] trace=b92144f70172 solicitando validación de JWT a AuthService
+gateway-1             | INFO:     [VIDEO Gateway] trace=b92144f70172 AuthService aprobó JWT
+gateway-1             | INFO:     [VIDEO Gateway] trace=b92144f70172 enrutando GET a backend=clients ruta=/clients/7d76de76-8a49-495f-b1a3-5e1be1aae6d7
+gateway-1             | INFO:     [VIDEO Gateway] trace=b92144f70172 backend=clients respondió HTTP=200
+gateway-1             | INFO:     [VIDEO Gateway] trace=ec0afef124d7 enrutando POST /internal/login al backend Clients
+gateway-1             | INFO:     [VIDEO Gateway] trace=473365d81383 recibió GET /api/clients/clients/me
+gateway-1             | INFO:     [VIDEO Gateway] trace=473365d81383 solicitando validación de JWT a AuthService
+gateway-1             | WARNING:  [VIDEO Gateway] trace=473365d81383 AuthService denegó solicitud HTTP=401; no se enruta

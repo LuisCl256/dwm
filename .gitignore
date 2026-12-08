@@ -1,0 +1,30 @@
+# Secretos y credenciales
+secrets/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Caché y archivos compilados de Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos comprimidos
+*.zip
+*.rar
+*.7z
+
+# Archivos temporales y respaldos
+*.tmp
+*.bak
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "trace": "807cde2a5079",
+  "body": {
+    "id": "e1990491-4f51-4b26-99e7-922a5ce0a071",
+    "numero_pedido": "FV-2026-13961B3F5A97",
+    "monto": 37980,
+    "moneda": "CLP",
+    "estado": "aprobado"
+  },
+  "hash_expuesto": false
+}

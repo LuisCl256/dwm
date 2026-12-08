@@ -1,0 +1,43 @@
+{
+  "RUN": "RUN103",
+  "prueba": "P27",
+  "criterio": "CA12",
+  "version": "U3-I4.1",
+  "revision_prueba": "1.2",
+  "fecha_hora": "2026-12-07T20:55:46.692494-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "admin y cliente ficticio",
+  "esperado": "Recuperación de consumidor: +1 pedido, +1 pago, +37980, +2 Aurora",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "observado": "Recuperación de consumidor: +1 pedido, +1 pago, +37980, +2 Aurora",
+  "correlaciones": [
+    "247e28dde89b",
+    "0ec018f7d3fe",
+    "5b2e41a9e4e0",
+    "fc984ea632b9",
+    "1a2932ab46dd",
+    "4c1cfb5367b4",
+    "85e6ec83f22e",
+    "2742b5ff85c1",
+    "9e809460925c",
+    "ae34d4549a7a",
+    "da8066fb46f5",
+    "d9de4a332162",
+    "f2c7a811aa9d",
+    "9f7c077735e0",
+    "0a74a7ed35c3",
+    "910807b16501",
+    "aa6c99f4b118",
+    "31e3a05548ae"
+  ],
+  "limitacion": "Preparación mediante API; acciones administrativas desde UI, controles negativos directos; datos ficticios retenidos; revisión humana pendiente.",
+  "pedido": "FV-2026-0D1CB8F7C4A6",
+  "restauracion": "Servicios reiniciados si procede; fixtures desactivados/cancelados cuando permitido; eventos y pagos ficticios conservados; P23 entregado consume solo producto de prueba."
+}

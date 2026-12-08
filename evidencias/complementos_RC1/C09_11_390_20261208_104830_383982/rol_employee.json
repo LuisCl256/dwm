@@ -1,0 +1,11 @@
+{
+  "status": 200,
+  "trace": "69bfbda27112",
+  "body": {
+    "id": "e11559b6-30fb-417b-957f-be1a1c781e66",
+    "nombre": "Empleado Flor y Vida",
+    "role": "employee",
+    "activo": true
+  },
+  "hash_expuesto": false
+}

@@ -1,0 +1,10 @@
+{
+  "status": 200,
+  "url": "http://127.0.0.1:8000/auth/login",
+  "trace": "392e805306e6",
+  "body": {
+    "token_type": "bearer",
+    "expires_in": 1800,
+    "role": "client"
+  }
+}

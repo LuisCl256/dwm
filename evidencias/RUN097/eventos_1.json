@@ -1,0 +1,19 @@
+[
+  {
+    "event_id": "9094e980-0917-472c-89f5-86bc151b4a6f",
+    "event_type": "order.created",
+    "total": 1000,
+    "items": [
+      {
+        "product_id": "ramo-prueba-u3-1336377145",
+        "quantity": 1,
+        "subtotal": 1000
+      }
+    ]
+  },
+  {
+    "event_id": "72635c72-ac81-421d-833d-56abf68c2d50",
+    "event_type": "payment.approved",
+    "total": 1000
+  }
+]

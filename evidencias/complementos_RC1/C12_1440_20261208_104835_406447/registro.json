@@ -1,0 +1,41 @@
+{
+  "ID": "C12_1440_20261208_104835_406447",
+  "prueba_complementaria": "C12",
+  "criterio": "CA12",
+  "version": "U3-RC1",
+  "revision_prueba": "C1.0",
+  "fecha_hora": "2026-12-08T10:48:35.459561-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "emulacion": false,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "admin, cliente ficticio y employee cuando corresponde",
+  "esperado": "Outbox confirmado con consumidor detenido, recuperación con mismos event_id, deltas y logs de transporte",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "observado": "Outbox confirmado con consumidor detenido, recuperación con mismos event_id, deltas y logs de transporte",
+  "correlaciones": [
+    "0c8002a36416",
+    "acfdee78cf6b",
+    "b621440d2bda",
+    "179fefd66347",
+    "67b9a6886ea4",
+    "8b9d1eabcb40",
+    "e02b58134dd7",
+    "6c5adddfe3c2",
+    "f4cc769cdc6e",
+    "eb65e1a97ae3",
+    "b13bc3d2586e",
+    "91f64756c2d0",
+    "a641f786ea32",
+    "616799c6dec1",
+    "126aa7a61070",
+    "6079bd788efb"
+  ],
+  "limitacion": "Preparación mediante API; acciones administrativas desde UI, controles negativos directos; datos ficticios retenidos; revisión humana pendiente.",
+  "pedido": "FV-2026-FD77818A1A21",
+  "restauracion": "Stock restaurado; fixtures desactivados/cancelados; registros y eventos ficticios conservados."
+}

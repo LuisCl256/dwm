@@ -1,0 +1,7 @@
+{
+  "edge": false,
+  "private_api": true,
+  "private_data": true,
+  "private_messaging": true,
+  "private_secrets": true
+}

@@ -1,0 +1,29 @@
+{
+  "RUN": "RUN134",
+  "prueba": "P16",
+  "criterio": "CA03",
+  "version": "U3-RC1",
+  "fecha_hora": "2026-12-07T21:52:38.230584-03:00",
+  "ejecutor": "Luis",
+  "navegador": "Chromium 159.0.8154.6",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "emulacion": true,
+  "entorno": "Docker local flor-vida-u3-test",
+  "rol": "visitante/cliente",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "esperado": "nombre corto bloqueado por UI, PATCH 422, perfil sin cambios",
+  "observado": "nombre corto bloqueado por UI, PATCH 422, perfil sin cambios",
+  "correlaciones": [
+    "4771b29d1ca0",
+    "217e8f996e8b",
+    "736cc20be81e",
+    "043e12e3a89f",
+    "06a6b00f376a",
+    "e9b76e99d22b"
+  ],
+  "fixture": "u3i2-400e5b35cf484dea@example.org",
+  "limitacion": "Cuentas ficticias nuevas, no eliminadas automáticamente; revisión humana pendiente; emulación de viewport"
+}

@@ -1,0 +1,314 @@
+{
+  "version": "U3-RC2",
+  "revision_prueba": "2.0",
+  "instrumento_sha256": "ceb1780b01ee3ffc7c509176cbbfc02430cd02c8bd79cd24dbd69efc7a891c12",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "ejecutor": "Luis",
+  "fecha": "2026-12-08T11:16:52.735384-03:00",
+  "navegador": "159.0.8154.6",
+  "estado": "aprobada (preliminar, revisar evidencia)",
+  "medidas": [
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "inicio_menu",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "inicio",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "catalogo_menu",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "catalogo_busqueda",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "catalogo_filtros",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "cuenta_menu",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "cuenta_login",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "cuenta_perfil",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "cuenta_logout",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "pedido_formulario",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "pedido_error",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "pedido_enviar",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "confirmacion_correo",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "confirmacion_pago",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "confirmacion_menu",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "pago_estado",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "historial",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "historial_cancelar",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "sesion_cerrada",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "panel_admin_menu",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "panel_admin_Productos",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "lista_admin_Productos",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "panel_admin_Pedidos",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "lista_admin_Pedidos",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "panel_admin_Clientes",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "lista_admin_Clientes",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "panel_admin_Pagos_simulados",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "lista_admin_Pagos_simulados",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "panel_admin_Analítica",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "lista_admin_Analítica",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "panel_employee_menu",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "panel_employee_Pedidos",
+      "control_dentro": true,
+      "sin_desborde": true
+    },
+    {
+      "viewport": 1440,
+      "documento": 1440,
+      "body": 1440,
+      "alto": 900,
+      "pantalla": "lista_employee_Pedidos",
+      "control_dentro": true,
+      "sin_desborde": true
+    }
+  ],
+  "restauracion": "stock 20; datos ficticios conservados",
+  "limitacion": "Emulación de viewport, no dispositivo físico; capturas y revisión humana pendientes."
+}

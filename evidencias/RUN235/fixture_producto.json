@@ -1,0 +1,13 @@
+{
+  "status": 201,
+  "trace": "fdb074c1d051",
+  "body": {
+    "id": "ramo-prueba-u3-839ae53dc8",
+    "nombre": "Ramo prueba U3",
+    "categoria": "ramos",
+    "precio": 1000,
+    "stock": 3,
+    "activo": true
+  },
+  "hash_expuesto": false
+}

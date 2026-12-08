@@ -1,0 +1,32 @@
+[
+  {
+    "RUN_origen": "RUN158",
+    "esperado": {
+      "id": "ramo-prueba-u3-0bc253bac4",
+      "activo": false,
+      "precio": 1500,
+      "stock": 3
+    },
+    "observado": {
+      "id": "ramo-prueba-u3-0bc253bac4",
+      "precio": 1500,
+      "stock": 3,
+      "activo": false
+    }
+  },
+  {
+    "RUN_origen": "RUN166",
+    "esperado": {
+      "id": "ramo-prueba-u3-f697e46f63",
+      "activo": false,
+      "precio": 1500,
+      "stock": 3
+    },
+    "observado": {
+      "id": "ramo-prueba-u3-f697e46f63",
+      "precio": 1500,
+      "stock": 3,
+      "activo": false
+    }
+  }
+]

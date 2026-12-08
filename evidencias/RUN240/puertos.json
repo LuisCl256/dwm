@@ -1,0 +1,32 @@
+{
+  "analytics": {},
+  "analytics_consumer": {},
+  "auth": {},
+  "broker": {},
+  "clients": {},
+  "frontend": {
+    "80/tcp": [
+      {
+        "HostIp": "127.0.0.1",
+        "HostPort": "8080"
+      }
+    ]
+  },
+  "gateway": {
+    "8000/tcp": [
+      {
+        "HostIp": "127.0.0.1",
+        "HostPort": "8000"
+      }
+    ]
+  },
+  "graphql": {},
+  "inventory": {},
+  "mongo": {},
+  "mongo_provision": {},
+  "order_producer": {},
+  "orders": {},
+  "payment_producer": {},
+  "payments": {},
+  "secret_manager": {}
+}

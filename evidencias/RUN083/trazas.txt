@@ -1,0 +1,41 @@
+gateway-1  | INFO:     [VIDEO Gateway] trace=8591805329fe enrutando POST /internal/register al backend Clients
+gateway-1  | INFO:     [VIDEO Gateway] trace=8591805329fe respuesta backend Clients HTTP=201
+gateway-1  | INFO:     [VIDEO Gateway] trace=99f1ceea6160 enrutando POST /internal/login al backend Clients
+gateway-1  | INFO:     [VIDEO Gateway] trace=99f1ceea6160 respuesta backend Clients HTTP=200
+gateway-1  | INFO:     [VIDEO Gateway] trace=99f1ceea6160 credenciales confirmadas por Clients; JWT emitido rol=client
+gateway-1  | INFO:     [VIDEO Gateway] trace=7f8b21aef622 recibió GET /api/clients/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=7f8b21aef622 solicitando validación de JWT a AuthService
+gateway-1  | INFO:     [VIDEO Gateway] trace=7f8b21aef622 AuthService aprobó JWT
+gateway-1  | INFO:     [VIDEO Gateway] trace=7f8b21aef622 enrutando GET a backend=clients ruta=/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=7f8b21aef622 backend=clients respondió HTTP=200
+gateway-1  | INFO:     [VIDEO Gateway] trace=8d7a3a07cfd3 recibió GET /api/clients/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=8d7a3a07cfd3 solicitando validación de JWT a AuthService
+gateway-1  | INFO:     [VIDEO Gateway] trace=8d7a3a07cfd3 AuthService aprobó JWT
+gateway-1  | INFO:     [VIDEO Gateway] trace=8d7a3a07cfd3 enrutando GET a backend=clients ruta=/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=8d7a3a07cfd3 backend=clients respondió HTTP=200
+gateway-1  | INFO:     [VIDEO Gateway] trace=c68e08872bdf recibió PATCH /api/clients/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=c68e08872bdf solicitando validación de JWT a AuthService
+gateway-1  | INFO:     [VIDEO Gateway] trace=c68e08872bdf AuthService aprobó JWT
+gateway-1  | INFO:     [VIDEO Gateway] trace=c68e08872bdf enrutando PATCH a backend=clients ruta=/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=637942567094 recibió GET /api/clients/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=637942567094 solicitando validación de JWT a AuthService
+gateway-1  | INFO:     [VIDEO Gateway] trace=637942567094 AuthService aprobó JWT
+gateway-1  | INFO:     [VIDEO Gateway] trace=637942567094 enrutando GET a backend=clients ruta=/clients/me
+gateway-1  | INFO:     [VIDEO Gateway] trace=637942567094 backend=clients respondió HTTP=200
+auth-1     | INFO:     [VIDEO AuthService] trace=7f8b21aef622 JWT validado con clave pública RSA; rol=client
+auth-1     | INFO:     [VIDEO AuthService] trace=8d7a3a07cfd3 JWT validado con clave pública RSA; rol=client
+auth-1     | INFO:     [VIDEO AuthService] trace=c68e08872bdf JWT validado con clave pública RSA; rol=client
+auth-1     | INFO:     [VIDEO AuthService] trace=637942567094 JWT validado con clave pública RSA; rol=client
+clients-1  | INFO:     [VIDEO Backend Clients] trace=8591805329fe token interno validado; INSERT flor_clients.clients
+clients-1  | INFO:     [VIDEO Persistencia] trace=8591805329fe MongoDB insert_one completado colección=clients
+clients-1  | INFO:     [VIDEO Backend Clients] trace=99f1ceea6160 token interno validado; SELECT flor_clients.clients para login
+clients-1  | INFO:     [VIDEO Persistencia] trace=99f1ceea6160 MongoDB find_one correcto; Argon2id verificado
+clients-1  | INFO:     [VIDEO Backend Clients] trace=7f8b21aef622 JWT RSA validado en backend; rol=client
+clients-1  | INFO:     [VIDEO Persistencia] trace=7f8b21aef622 MongoDB find_one flor_clients.clients por usuario autenticado
+clients-1  | INFO:     [VIDEO Persistencia] trace=7f8b21aef622 MongoDB consulta de perfil correcta
+clients-1  | INFO:     [VIDEO Backend Clients] trace=8d7a3a07cfd3 JWT RSA validado en backend; rol=client
+clients-1  | INFO:     [VIDEO Persistencia] trace=8d7a3a07cfd3 MongoDB find_one flor_clients.clients por usuario autenticado
+clients-1  | INFO:     [VIDEO Persistencia] trace=8d7a3a07cfd3 MongoDB consulta de perfil correcta
+clients-1  | INFO:     [VIDEO Backend Clients] trace=637942567094 JWT RSA validado en backend; rol=client
+clients-1  | INFO:     [VIDEO Persistencia] trace=637942567094 MongoDB find_one flor_clients.clients por usuario autenticado
+clients-1  | INFO:     [VIDEO Persistencia] trace=637942567094 MongoDB consulta de perfil correcta
